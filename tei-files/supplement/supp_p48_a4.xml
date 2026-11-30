@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1874, Henry Bradshaw. [in] The Preface to "The Geste Hystoriale."</title>
+        <title>1874, Henry Bradshaw. The Preface to "The Geste Hystoriale."</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -38,7 +38,7 @@
           <analytic>
             <author cert="high" role="M" ref="http://viaf.org/viaf/37074791">Bradshaw, Henry</author>
             <date cert="high" when="1874">1874</date>
-            <title level="a">[in] The Preface to "The Geste Hystoriale."</title>
+            <title level="a">The Preface to "The Geste Hystoriale."</title>
           </analytic>
           <monogr>
             <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>

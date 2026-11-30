@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1894-96, Frederick James Furnivall, George Campbell Macaulay and W. H. McCormick. Three more Parallel-texts of Chaucer's Troilus.</title>
+        <title>1894-96, William Symington Furnivall, George Campbell Macaulay and William Symington McCormick. Three more Parallel-texts of Chaucer's Troilus.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -38,7 +38,7 @@
           <analytic>
             <author cert="high" role="M" ref="http://viaf.org/viaf/71467450">Furnivall, Frederick James</author>
             <author cert="high" role="M" ref="http://viaf.org/viaf/59177854">Macaulay, George Campbell</author>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">McCormick, W. H.</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/278278842">McCormick, William Symington</author>
             <date cert="high" from="1894" to="1896">1894-96</date>
             <title level="a">Three more Parallel-texts of Chaucer's Troilus.</title>
           </analytic>

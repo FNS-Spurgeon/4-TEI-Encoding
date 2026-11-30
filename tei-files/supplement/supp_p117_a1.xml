@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1891, Hales, John. Article on Chaucer's Prioress's 'Greatest oath.'</title>
+        <title>1891, Hales, John Wesley. Article on Chaucer's Prioress's 'Greatest oath.'</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Hales, John</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/28016235">Hales, John Wesley</author>
             <date cert="high" when="1891">1891</date>
             <title level="a">Article on Chaucer's Prioress's 'Greatest oath.'</title>
           </analytic>

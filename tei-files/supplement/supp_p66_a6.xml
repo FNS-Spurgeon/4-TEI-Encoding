@@ -37,7 +37,7 @@
         <biblStruct>
           <analytic>
             <author cert="high" role="M" ref="http://viaf.org/viaf/77690192">Storr, Francis</author>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Turner, Hawes</author>
+            <author cert="high" role="M">Turner, Hawes</author>
             <date cert="high" when="1878">1878</date>
             <title level="a">Canterbury Chimes, or Chaucer Tales retold for Children.</title>
           </analytic>

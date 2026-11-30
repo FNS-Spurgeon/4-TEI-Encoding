@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1898, Alfred William Pollard, Henry Frank Heath, Mark Harvey Liddell and W. S. McCormick. The Works of Geoffrey Chaucer.</title>
+        <title>1898, Alfred William Pollard, Henry Frank Heath, Mark Harvey Liddell and William Symington McCormick. The Works of Geoffrey Chaucer.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -39,7 +39,7 @@
             <author cert="high" role="M" ref="http://viaf.org/viaf/4951293">Pollard, Alfred William</author>
             <author cert="high" role="M" ref="http://viaf.org/viaf/43833889">Heath, Henry Frank</author>
             <author cert="high" role="M" ref="http://viaf.org/viaf/69300054">Liddell, Mark Harvey</author>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">McCormick, W. S.</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/278278842">McCormick, William Symington</author>
             <date cert="high" when="1898">1898</date>
             <title level="a">The Works of Geoffrey Chaucer</title>
           </analytic>

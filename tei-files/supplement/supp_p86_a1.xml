@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1881, W. M. Bloxam. On Chaucer's Monument in Westminster Abbey.</title>
+        <title>1881, Matthew Holbeche Bloxam. On Chaucer's Monument in Westminster Abbey.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Bloxam, W. M.</author>
+            <author cert="high" role="M">Bloxam, Matthew Holbeche</author>
             <date cert="high" when="1881">1881</date>
             <title level="a">On Chaucer's Monument in Westminster Abbey.</title>
           </analytic>

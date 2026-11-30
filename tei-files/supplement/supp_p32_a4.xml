@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1871, Stevenson, Jos. Report [in] Second Report of the Royal Com mission on Historical Manuscripts.</title>
+        <title>1871, Joseph Stevenson. Report [in] Second Report of the Royal Com mission on Historical Manuscripts.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Stevenson, Jos</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/66558217">Stevenson, Joseph</author>
             <date cert="high" when="1871">1871</date>
             <title level="a">Report [in] Second Report of the Royal Com mission on Historical Manuscripts.</title>
           </analytic>

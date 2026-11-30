@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1899, Herdman, H. H., Jr. The "Troilus and Cressida" of Chaucer and of Shakspere.</title>
+        <title>1899, H. H. Herdman. The "Troilus and Cressida" of Chaucer and of Shakspere.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Herdman, H. H., Jr.</author>
+            <author cert="high" role="M">Herdman, H. H.</author>
             <date cert="high" when="1899">1899</date>
             <title level="a">The "Troilus and Cressida" of Chaucer and of Shakspere.</title>
           </analytic>

@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1900, Frederick Kloeber. 'With sory grace,' and similar Forms of Imprecation in Chaucer.</title>
+        <title>1900, Frederick Klaeber. 'With sory grace,' and similar Forms of Imprecation in Chaucer.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Kloeber, Frederick</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/109640920">Klaeber, Frederick</author>
             <date cert="high" when="1900">1900</date>
             <title level="a">'With sory grace,' and similar Forms of Imprecation in Chaucer.</title>
           </analytic>
@@ -84,7 +84,7 @@
       <div type="allusion">
         <milestone unit="page" n="166"/>
         
-        <ab type="imprint">1900. Kloeber, Frederick. <hi rend="italic">'With sory grace,' and similar Forms of Imprecation in Chaucer</hi> [in] <hi rend="italic">Modern Language Notes</hi>, Baltimore, 1900, xol. xv, pp. 191-2.</ab>
+        <ab type="imprint">1900. Klaeber, Frederick. <hi rend="italic">'With sory grace,' and similar Forms of Imprecation in Chaucer</hi> [in] <hi rend="italic">Modern Language Notes</hi>, Baltimore, 1900, xol. xv, pp. 191-2.</ab>
         
         <ab type="quotation">
           <seg type="gloss">['With sory grace,' 'with harde grace,' 'with meschaunce,' 'with sorwe,' 'with yvel preef.']</seg>

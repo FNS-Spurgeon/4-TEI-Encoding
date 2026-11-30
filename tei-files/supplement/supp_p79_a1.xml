@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1880, George Harris, LL.D. Domestic every-day Life, Manners, and Customs in this Country, from the earliest Period to the end of the Eighteenth Century.</title>
+        <title>1880, George Harris. Domestic every-day Life, Manners, and Customs in this Country, from the earliest Period to the end of the Eighteenth Century.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Harris, George, LL.D.</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/38376249">Harris, George</author>
             <date cert="high" when="1880">1880</date>
             <title level="a">Domestic every-day Life, Manners, and Customs in this Country, from the earliest Period to the end of the Eighteenth Century.</title>
           </analytic>

@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1881, R. B. Sheridan Knowles. Report [in] Eighth Report of the Royal Commission on Historical Manuscripts.</title>
+        <title>1881, Richard Brinsley Knowles. Report [in] Eighth Report of the Royal Commission on Historical Manuscripts.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">R. B. Sheridan Knowles</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/18594636">Knowles, Richard Brinsley</author>
             <date cert="high" when="1881">1881</date>
             <title level="a">Report [in] Eighth Report of the Royal Commission on Historical Manuscripts.</title>
           </analytic>

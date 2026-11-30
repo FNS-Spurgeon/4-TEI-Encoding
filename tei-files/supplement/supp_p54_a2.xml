@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1875, R. F. Child. Article [on] Chaucer.</title>
+        <title>1875, Francis James Child. Article [on] Chaucer.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Child, R. F.</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/22185356">Child, Francis James</author>
             <date cert="high" when="1875">1875</date>
             <title level="a">Article [on] Chaucer.</title>
           </analytic>
@@ -84,7 +84,7 @@
       <div type="allusion">
         <milestone unit="page" n="54"/>
         
-        <ab type="imprint">1875. Child, R. F. Article [on] <hi rend="italic">Chaucer</hi>, [in] <hi rend="italic">Johnson's Universal Cyclopædia</hi>, 1875, vol. i, pp. 894-5.</ab>
+        <ab type="imprint">1875. Child, F. J. Article [on] <hi rend="italic">Chaucer</hi>, [in] <hi rend="italic">Johnson's Universal Cyclopædia</hi>, 1875, vol. i, pp. 894-5.</ab>
         
         <ab type="quotation">
           <seg type="gloss">[This article was enlarged by Child for the new edition of

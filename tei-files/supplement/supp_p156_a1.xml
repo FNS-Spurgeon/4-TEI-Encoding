@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1898-9, Alphonso G. Newcombe. License in English Rhyme.</title>
+        <title>1898-9, Alphonso Gerald Newcomer. License in English Rhyme.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Newcombe, Alphonso G.</author>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/55199878">Newcomer, Alphonso Gerald</author>
             <date cert="high" from="1898" to="1899">1898-9</date>
             <title level="a">License in English Rhyme.</title>
           </analytic>
@@ -84,7 +84,7 @@
       <div type="allusion">
         <milestone unit="page" n="156"/>
         
-        <ab type="imprint">1898-9. Newcombe, Alphonso G. <hi rend="italic">License in English Rhyme</hi>, I and II, [in] <hi rend="italic">Nation</hi>, New York, Jan. 26, 1899, vol. lxviii, pp. 64, 65, 83 [written Dec. 30, 1898].</ab>
+        <ab type="imprint">1898-9. Newcomer, Alphonso G. <hi rend="italic">License in English Rhyme</hi>, I and II, [in] <hi rend="italic">Nation</hi>, New York, Jan. 26, 1899, vol. lxviii, pp. 64, 65, 83 [written Dec. 30, 1898].</ab>
         
         <ab type="quotation">
           <seg><note place="margin">[p. 64]</note>. . . The practice of Chaucer and Gower is clear. They

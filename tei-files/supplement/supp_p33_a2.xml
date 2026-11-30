@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1872, Alfred John Horwood and J. E. Martin. Report [in] Third Report of the Royal Commission on Historical Manuscripts.</title>
+        <title>1872, Alfred John Horwood and John Edward Martin. Report [in] Third Report of the Royal Commission on Historical Manuscripts.</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -37,7 +37,7 @@
         <biblStruct>
           <analytic>
             <author cert="high" role="M" ref="http://viaf.org/viaf/7470435">Horwood, Alfred John</author>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">Martin, J. E.</author>
+            <author cert="high" role="M">Martin, John Edward</author>
             <date cert="high" when="1872">1872</date>
             <title level="a">Report [in] Third Report of the Royal Commission on Historical Manuscripts.</title>
           </analytic>

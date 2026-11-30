@@ -4,7 +4,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>1887, "H. A." Chaucer's "Lymote."</title>
+        <title>1887, Unknown. Chaucer's "Lymote."</title>
         <respStmt>
           <name xml:id="DS">Devani Singh</name>
           <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
@@ -36,7 +36,7 @@
       <sourceDesc>
         <biblStruct>
           <analytic>
-            <author cert="high" role="M" ref="http://viaf.org/viaf/">"H. A."</author>
+            <author cert="high" role="M">Unknown</author>
             <date cert="high" when="1887">1887</date>
             <title level="a">Chaucer's "Lymote."</title>
           </analytic>
