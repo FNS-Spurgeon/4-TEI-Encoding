@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/FNS-Spurgeon/4-TEI-Encoding/refs/heads/main/odd/tei_chaucerAllusions.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="part1_p459_a9">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1781, Robert Henry. The History of Great Britain, from the First Invasion of it by the Romans under Julius Cæsar, Written on a New Plan.</title>
+        <respStmt>
+          <name xml:id="DS">Devani Singh</name>
+          <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="EL">Elina Leblanc</name>
+          <resp>Data modelling, OCR correction, text encoding and uploading in the database.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="JS">Jordan Skinner</name>
+          <resp>Corpus enhacement and verification of data accuracy. Control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="MA">Miranda Althaus</name>
+          <resp>Transcriptions proofreading.</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Project SNSF "Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities" (n°225925)</publisher>
+        <authority>Department of English Language and Literature, Faculty of Humanities, University of Geneva</authority>
+        <address>
+          <addrLine>12, boulevard des Philosophes</addrLine>
+          <addrLine>1205 Genève</addrLine>
+        </address>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/7726958">Henry, Robert</author>
+            <date cert="high" when="1781">1781</date>
+            <title level="a">The History of Great Britain, from the First Invasion of it by the Romans under Julius Cæsar, Written on a New Plan.</title>
+          </analytic>
+          <monogr>
+            <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>
+            <author>Spurgeon, Caroline</author>
+            <note>We used the digitizations made by Google for the University of Michigan (Public Domain, Google-Digitized). The facsimile can be found on HathiTrust.<ptr target="https://hdl.handle.net/2027/mdp.39015066184931"/></note>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <publisher>University Press</publisher>
+              <date>1925</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+            <biblScope unit="part">I</biblScope>
+            <biblScope unit="page" source="https://hdl.handle.net/2027/mdp.39015016921887?urlappend=%3Bseq=655">459-463</biblScope>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The digital part of the SNSF project 'Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities' aims to create the first open-access database dedicated to the criticism and reception of Chaucer throughout history. It draws on the compilation and cataloguing work carried out by Professor Caroline Spurgeon (1869–1942) and collected in 'Five Hundred Years of Chaucer Criticism and Allusion'. This work consists of three volumes and a supplement, which will be systematically transcribed, corrected, enriched, encoded and published online, in order to facilitate future research and bring new perspectives to light.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The original spelling and punctuation are retained. Meaningful layouts are reproduced, i.e. verses, printed marginalia, dots lines, tables, etc. However, we do not consider, the line breaks for prose, the columns or the curly brackets. The same rules apply for special characters and glyphs. Otiose letters are normalised, as well as spaces before punctuation marks.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="FoNDUE" version="0.1">
+          <label>FoNDUE</label>
+          <ptr target="https://fondue.unige.ch/"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass>
+        <catRef scheme="#criticism" target="#learning"/>
+        <catRef scheme="#criticism" target="#praised"/>
+        <catRef scheme="#works" target="#astrolabe"/>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-08" who="#EL">Creation of the TEI file and enrichment of data</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="allusion">
+        <milestone unit="page" n="459"/>
+        
+        <ab type="imprint">1781. Henry, Robert. <hi rend="italic">The History of Great Britain, from the First Invasion of it by the Romans under Julius Cæsar, Written on a New Plan</hi>, vol. iv [A.D. 1216-1399], pp. 467, 469-471, 510-11, 522, 524, 584, 589-90, 595, 597-8,605-6. [For a reference in vol. v, 1785, see below, App. A., 1785.]</ab>
+        
+        <milestone unit="page" n="460"/>
+        
+        <ab type="quotation">
+          <seg><note place="margin">[p. 467]</note>Poetasters abound in every age; but real and great poets,
+            who do honour to their country, and merit a place in its
+            history, are commonly very few. Of such excellent poets,
+            who were also men of uncommon worth and learning, I know
+            only three, viz. John Gower, Geoffrey Chaucer, and John
+            Barbour, who flourished in Britain in the present period
+            <add>[1216-1399]</add>. . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 469]</note>Geoffrey Chaucer, the contemporary and intimate<note place="margin">Geoffrey Chaucer</note>
+            friend of Gower, was born in London about A.D. 1328 . . .</seg>
+            
+            [This imaginary date is followed by other like details
+            from the Life in Urry's Chaucer 1721, Bale, Leland,
+            <hi rend="italic">Biographia Britannica</hi>, and Thomas Usk's <hi rend="italic">Testament of Love</hi>,
+            (treated as Chaucer's). Chaucer's <hi rend="italic">Conclusions of the Astrolabe</hi>
+            are called "A work which discovers an extensive knowledge
+            in astronomy, with an admirable faculty of communicating
+            that knowledge to a child only ten years of age." The account
+            of the poet winds up with the following:]
+            
+          <seg><note place="margin">[p. 471]</note>Whoever reads the works of Chaucer with attention, will be
+            surprised at the variety and extent of his learning, as well as
+            charmed with the fertility of his invention, the sweetness of
+            his numbers, (for the times in which he lived), and all the
+            other marks of a great and cultivated genius. The writer of
+            his life prefixed to Mr. Urry’s edition of his works, hath given
+            him the following character, and produced sufficient evidence
+            that he deserved it: "In one word, he was a great scholar, a
+            pleasant wit, a candid critic, a sociable companion, a stedfast
+            friend, a grave philosopher, a temperate œconomist, and a pious
+            Christian." Should such a man ever be forgotten?
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 510]</note>When Chaucer was roused from his famous poetical dream,
+            he expresses his surprise, that all the gay objects which he
+            had seen in his sleep were vanished, and he saw nothing,
+            <lg>
+              <l>Save on the wals old portraiture</l>
+              <l>Of horsmen, haukes, and houndis,</l>
+              <l>And hart dire all full of woundis.<note type="footnote" n="[1]">[Chaucer's Works, by Urry, p. 587, col. 1. ["Chaucer's Dream"
+                  (<hi rend="italic">The lsle of Ladies</hi>, not by Chaucer), ll. 2168-70.]]</note></l>
+            </lg>
+            This, I am persuaded, is a real description of the poet's bed¬
+            chamber. In the same poem, Chaucer describes a church¬
+            window:
+            <lg>
+              <l>—richly ypeint</l>
+              <l>With lives of many divers seint.</l>
+            </lg>
+            <lb/>. . . . . .</seg>
+          
+          <milestone unit="page" n="461"/>
+            
+          <seg><note place="margin">[p. 511]</note>It is said of the squire, or knight’s son, in Chaucer,
+            <lg>
+              <l>Songis he could make, and well endite,</l>
+              <l>Just, and eke daunce, and well portraie and write.<note type="footnote" n="[2]">[Chaucer's Works, p. 2. [ed. Skeat, Prol. ll. 95-6.]]</note></l>
+            </lg>
+            <lb/>. . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 522.]</note>It is remarkable, that though Barbour was a Scotsman, his
+            language is rather more intelligible to a modern English reader
+            than that of any other poet of the fourteenth century, his great
+            contemporary Chaucer himself not excepted.</seg>
+            
+          <seg><note place="margin">Chaucer and Gower.</note>At the same time flourished the two princes of ancient
+            English poets, the great improvers of their art, and polishers
+            of the language of their country, Jeoffrey Chaucer and John
+            Gower, whose personal histories have been briefly related.
+            The shortest analysis that could be given of the numerous
+            works of these two venerable bards would swell this section
+            far beyond its due proportion; it is therefore hoped that the
+            reader will be satisfied with the following characters of their
+            poetical talents, drawn by the hand of one of the most
+            ingenious and intelligent critics of the present age, who appears
+            to have studied their works with great attention.</seg>
+            
+          <seg type="gloss">[Henry then quotes from 'Mr. Warton's History of English Poetry,
+            v. i, p. 457,' last paragraph of the extract on Chaucer,
+            q.v. above, pp. 440-1, "Enough hath been said to prove
+            . . . a singular qualification"; and adds from the same work,
+            vol. ii (1778), p. 1, a short bit on Gower, "If Chaucer had not
+            existed . . . to establish an English style."]
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 524]</note>Among the accomplishments of Chaucer's parish-clerk we
+            are told,
+            <l>In twenty manir couth he trip and daunce</l>
+            . . . . . . . .
+            <l>And as well couth he play on a giterne.<note type="footnote" n="[3]">[Chaucer, p. 26. [ed. Skeat, Miller's Tale, ll. 3328-33.]]</note></l>
+            Chaucer's miller was also a musician; but on a more vulgar
+            instrument.
+            <lg>
+              <l>A bagge pipe well couth he blowe and sowne,</l>
+              <l>And therewithal brought he us out of towne.<note type="footnote" n="[4]">[Ibid., p. 5. [ed. Skeat, Prol., ll. 565-6.]]</note></l>
+            </lg>
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 584]</note>Besides this, Chaucer, Gower, Wickliff, and several others,
+            composed voluminous works, both of prose and verse, in
+            English; and being men of learning, well acquainted with
+            
+            <milestone unit="page" n="462"/> 
+             
+            French and Latin, and some of them with Greek and Italian,
+            they borrowed many words and idioms from those languages,
+            with which they adorned and enriched their own. By these
+            means, the Anglo-Saxon tongue was greatly changed before
+            the end of this period, and the language of the best writers
+            approached much nearer to modern English than that of
+            Robert of Gloucester, and others who flourished in the
+            thirteenth century.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 589]</note>Geoffrey Chaucer's account of the dresses of his age is not
+            more favourable. "Alas! may not a man si as in our daies
+            the sinnefull costlewe arraie of clothing . . .'<note type="footnote" n="[5]">[Chaucer's Works, by Urry, p. 198. [ed. Skeat, Parson’s Tale, 415-30.]]</note></seg>
+            
+          <seg><note place="margin">[p. 590]</note>Some other parts of this description are too indelicate to be
+            admitted into this work. . . .
+            Chaucer's spruce parish-clerk Absolom
+            Had Paul 'is windows corven on his shose<note type="footnote" n="[6]">[Chaucer's Works, p. 26. [ed. Skeat, Miller’s Tale, l. 3318.]]</note>
+            These shoes were called crackowes; and continued in fashion
+            about three centuries . . .
+            <lb/>. . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 595]</note>The cook in the Canterbury Tales was no mean proficient in
+            his profession.
+            <l>A coke thei haddè with them for the nones,</l>
+            . . . . . . . . .
+            <l>For blank-manger, that made he with the best.<note type="footnote" n="[7]">[Chaucer's Works, p. 4. [ed. Skeat, Prol., ll. 379-87.]]</note></l>
+            Chaucer, in the Parson's Tale, complains of the too laboured
+            and artificial cookery of those times: "Pride of the table
+            <l><note place="margin">[p. 596]</note>apereth also full ofte . . . so that it is abusion to think."<note type="footnote" n="[8]">[Chaucer's Works, p. 198. [ed. Skeat, Parson's Tale, l. 445.]]</note></l>
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 597]</note>In our present period, people of all ranks made only two
+            stated meals a-day, dinner and supper, the former in the fore¬
+            <note place="margin">[p. 598]</note>noon, the latter in the evening. . . . These two meals, and
+            the times at which they were taken, are mentioned in the
+            following lines of Chaucer.
+            <lg>
+              <l>For every day, when Beryn rose, unwash he wold dyne,</l>
+              <l>And draw hym to his feléship, as even as a lyne,</l>
+              <l>And then come home, and ete and soop, and sclepe al nyht.<note type="footnote" n="[9]">[Chaucer's Works, p. 603, col. 1. [ed. Furnivall and Stone, 1887,
+                  Chaucer Society, ll. 1069-71; the Tale of Beryn is not by Chaucer.]]</note></l>
+            </lg>
+            The following lines contain an enumeration of some of the
+            spices known and used in this period.
+            
+            <milestone unit="page" n="463"/>
+            
+            <lg>
+              <l>There was ike wexing many a spice,</l>
+              <l>As clowe, gilofre, and licorice,</l>
+              <l>Gingiber, and grein de Paris,</l>
+              <l>Canell at setewale of pris,</l>
+              <l>And many a spice delitable</l>
+              <l>To eten whan man rise fro table.</l><note type="footnote" n="[10]">[Chaucer's Works, p. 224, col. 2. [ed. Skeat, Romaunt of the Rose,
+              ll. 1367-72.]</note>
+            </lg>
+            <lb/>. . . . . . . . .</seg>
+          
+          <seg><note place="margin">[p. 605]</note>Many of Chaucer's Canterbury Tales are in the facetious
+            strain, and are therefore called comedies; some of them are
+            mournful stories, and are called tragedies. He gives this last
+            name to his poem of Troilus and Creside.
+            <note place="margin">[p. 606]</note><l>Go, litil boke, go, litil tragedie . . .</l>
+            <lb/>. . . . . . . .
+            <l>So sende me might to make some comedie.<note type="footnote" n="[11]">[Chaucer’a Works, p. 332. [ed. Skeat, Troilus, ll. 1786-8.]]</note></l>
+            Tragedy is thus described by Chaucer's monk in the prologue
+            to his tale,
+            <l>Tragidy is to tell a certain story,</l>
+            . . . .. . ..
+            <l>Lo! this ought enough you for to suffice.<note type="footnote" n="[12]">[Chaucer's Works, p. 161. [ed. Skeat, Monk’s Prol., ll. 8163-72.]]</note></l>
+            <note place="margin">Tragetours or jugglers</note>Tragetours,... or jugglers, contributed to the amusement
+            of those who could afford to pay them for their exhibitions,
+            which tended to excite surprise and admiration, by certain
+            tricks and appearances which imposed upon the senses of the
+            spectators. Several of these exhibitions are described by
+            Chaucer, of which it will be sufficient to produce an example,
+            <l>For I am sikir there be sciences,</l>
+            . . . . . . .
+            <note place="margin">[p. 607]</note><l>Thus semid it to every mann’is sight.<note type="footnote" n="[13]">[Ed. Skeat, Frankleyn’s Tale, ll. 1139-51.]</note></l>
+          </seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

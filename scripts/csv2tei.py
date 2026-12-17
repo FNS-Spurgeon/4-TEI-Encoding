@@ -3,7 +3,7 @@ from datetime import date
 import csv
 import os
 
-file = "../../3-DataEnrichment/2-DataEnriched/vol1-1700-1750-allusions-enriched.csv"
+file = "../../3-DataEnrichment/2-DataEnriched/vol1-1751-1800-allusions-enriched.csv"
 
 ns = {'tei': 'http://www.tei-c.org/ns/1.0'}
 
@@ -75,8 +75,13 @@ with open(file, 'r', encoding='utf-8') as f:
             author1 = etree.SubElement(analytic, "author")
             author1.text = row[9]
         else:
-            author1 = etree.SubElement(analytic, "author", cert=row[8], role=row[10][0].upper(), ref="http://viaf.org/viaf/" + row[11])
-            author1.text = row[9]
+            if " " in row[9]:
+                names = row[9].split(" ")
+                author1 = etree.SubElement(analytic, "author", cert=row[8], role=row[10][0].upper(), ref="http://viaf.org/viaf/" + row[11])
+                author1.text = names[1] + ", " + names[0]
+            else:
+                author1 = etree.SubElement(analytic, "author", cert=row[8], role=row[10][0].upper(), ref="http://viaf.org/viaf/" + row[11])
+                author1.text = row[9]
 
         date1 = etree.SubElement(analytic, "date", cert=row[6], when=row[5])
         date1.text = row[5]
@@ -193,7 +198,7 @@ with open(file, 'r', encoding='utf-8') as f:
 
         tree = etree.ElementTree(root)
 
-        path_tei = '../tei-files/vol1-1700-1750-xml'  # New folder to save the files
+        path_tei = '../tei-files/vol1-1751-1800-xml'  # New folder to save the files
         if not os.path.isdir(path_tei):
             os.mkdir(path_tei)
 

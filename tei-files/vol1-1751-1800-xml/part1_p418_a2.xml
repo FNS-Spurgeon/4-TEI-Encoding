@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/FNS-Spurgeon/4-TEI-Encoding/refs/heads/main/odd/tei_chaucerAllusions.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="part1_p418_a2">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>[1760-1?], Thomas Gray. Metrum. Observations on English Metre.</title>
+        <respStmt>
+          <name xml:id="DS">Devani Singh</name>
+          <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="EL">Elina Leblanc</name>
+          <resp>Data modelling, OCR correction, text encoding and uploading in the database.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="JS">Jordan Skinner</name>
+          <resp>Corpus enhacement and verification of data accuracy. Control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="MA">Miranda Althaus</name>
+          <resp>Transcriptions proofreading.</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Project SNSF "Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities" (n°225925)</publisher>
+        <authority>Department of English Language and Literature, Faculty of Humanities, University of Geneva</authority>
+        <address>
+          <addrLine>12, boulevard des Philosophes</addrLine>
+          <addrLine>1205 Genève</addrLine>
+        </address>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/9889965">Gray, Thomas</author>
+            <date cert="low" from="1760" to="1761">[1760-1?]</date>
+            <title level="a">Metrum. Observations on English Metre.</title>
+          </analytic>
+          <monogr>
+            <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>
+            <author>Spurgeon, Caroline</author>
+            <note>We used the digitizations made by Google for the University of Michigan (Public Domain, Google-Digitized). The facsimile can be found on HathiTrust.<ptr target="https://hdl.handle.net/2027/mdp.39015066184931"/></note>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <publisher>University Press</publisher>
+              <date>1925</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+            <biblScope unit="part">I</biblScope>
+            <biblScope unit="page" source="https://hdl.handle.net/2027/mdp.39015016921887?urlappend=%3Bseq=610">418-421</biblScope>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The digital part of the SNSF project 'Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities' aims to create the first open-access database dedicated to the criticism and reception of Chaucer throughout history. It draws on the compilation and cataloguing work carried out by Professor Caroline Spurgeon (1869–1942) and collected in 'Five Hundred Years of Chaucer Criticism and Allusion'. This work consists of three volumes and a supplement, which will be systematically transcribed, corrected, enriched, encoded and published online, in order to facilitate future research and bring new perspectives to light.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The original spelling and punctuation are retained. Meaningful layouts are reproduced, i.e. verses, printed marginalia, dots lines, tables, etc. However, we do not consider, the line breaks for prose, the columns or the curly brackets. The same rules apply for special characters and glyphs. Otiose letters are normalised, as well as spaces before punctuation marks.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="FoNDUE" version="0.1">
+          <label>FoNDUE</label>
+          <ptr target="https://fondue.unige.ch/"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass>
+        <catRef scheme="#criticism" target="#praised"/>
+        <catRef scheme="#criticism" target="#finalE"/>
+        <catRef scheme="#criticism" target="#ridingRhyme"/>
+        <catRef scheme="#criticism" target="#pronunciation"/>
+        <catRef scheme="#criticism" target="#language"/>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-08" who="#EL">Creation of the TEI file and enrichment of data</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="allusion">
+        <milestone unit="page" n="418"/>
+        
+        <ab type="imprint">[1760-1?] Gray, Thomas. <hi rend="italic">Metrum. Observations on English Metre.</hi> [Miscellaneous notes on metre and on early English poetry, which form part of the material intended for his projected History of Poetry. Pembroke MSS. Cambr., first printed by T. J. Mathias in 1814.] (Gray’s Works, ed. E. Gosse, 1884, vol. i, pp. 325-6, 328-9, 335-6, 339, 343-4, 345 n., 346-8, 353-5, 357 n., 358-9. <hi rend="italic">Some Remarks on the Poems of John Lydgate</hi>, pp. 390-1, 397, 401-2, 407.)</ab>
+        
+        <ab type="quotation">
+          <seg><note place="margin">[p. 325]</note>Though I would not with Mʳ. Urry,<note type="footnote" n="[1]">See the Preface to Urry’s Chaucer. Fol.</note> the Editor of Chaucer,
+            insert words and syllables, unauthorized by the oldest
+            manuscripts, to help out what seems lame and defective in the
+            measure of our ancient writers, yet as I see those manuscripts,
+            and the first printed editions, so extremely inconstant in their
+            manner of spelling one and the same word as to vary
+            
+            <milestone unit="page" n="419"/>
+            
+            continually, and often in the compass of two lines, and seem to
+            have no fixed orthography, I cannot help thinking it probable,
+            <note place="margin">[p. 326]</note>neglect of transcribers, or that the manner of reading made up
+            that many great inequalities in the metre are owing to the
+            for the defects which appear in the writing. Thus the y
+            which we often see prefixed to participles passive, ycleped,
+            yhewe, &amp;c. is not a mere arbitrary insertion to fill up the
+            verse, but is the old Anglo-Saxon augment . . . which as
+            early as Edward the Confessor's time, began to be written
+            with a y, or an i. . . .<note type="footnote" n="2">. . . Chaucer seems to have been well aware of the injustice that his
+            copyists might chance to do to him: he says, towards the end of his Troilus,
+            <lg><l>'And for there is so great diversitie,</l>
+            <l>In English, and in writing of our tong;'</l></lg>
+            [quotes the whole passage, ll. 1793-6].</note>This syllable, though (I suppose)
+            then out of use in common speech, our poets inserted,
+            where it suited them, in verse.—</seg>
+            
+          <seg type="gloss"><note place="margin">[p 327]</note>[The same was the case with the final syllable of verbs-in, -on, -en, -an]</seg>
+            
+          <seg>. . . As then our writers inserted these initial and final letters, or
+            omitted them; and, where we see them written, we do not
+            doubt that they were meant to fill up the measure; it follows,
+            <note place="margin">[p. 328]</note>that these Poets had an ear not insensible to defects in metre;
+            and where the verse seems to halt, it is very probably
+            occasioned by the transcriber’s neglect, who, seeing a word
+            spelt differently from the manner then customary, changed or
+            omitted a few letters without reflecting on the injury done to
+            the measure. The case is the same with the genitive case
+            singular and the nominative plural of many nouns, . . . but
+            we now have reduced them, by our pronunciation, to an equal
+            number of syllables with their nominatives singular. This
+            was commonly done too, I imagine, in Chaucer’s and Lydgate's
+            time; but, in verse, they took the liberty either to follow the
+            old language in pronouncing the final syllable, or to sink the
+            <note place="margin">[p. 329]</note>vowel and abridge it, as was usual, according to the necessity
+            of their versification. I have mentioned . . . the e mute,
+            and their use of it in words derived from the French, and I
+            imagine that they did the same in many words of true English
+            origin, which the Danes had before robbed of their final
+            consonant . . . Here we may easily conceive, that though
+            the n was taken away, yet the e continued to be pronounced
+            faintly, and though in time it was quite dropped in conversation,
+            yet when the poet thought fit to make a syllable of it,
+                        
+            <milestone unit="page" n="420"/>
+            
+            it no more offended their ears than it now offends those of a
+            Frenchman to hear it so pronounced, in verse.</seg>
+            
+          <seg type="gloss"><note place="margin">[pp. 329-35]</note>[Puttenham’s remarks on metre.]</seg>
+            
+          <seg><note place="margin">[p. 385]</note>These reflections may serve to shew us, that Puttenham,
+            though he lived within about one hundred and fifty years of
+            Chaucer's time, must have been mistaken with regard to what
+            the old writers called their Riding Rhyme; for the Canterbury
+            Tales, which he gives as an example of it, are as exact in their
+            measure and in their pause as in the Troilus and Cresseide,
+            where he says, "the metre is very grave and stately"; and
+            this not only in the Knight's Tale, but in the comic
+            Introduction and Characters . . .
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg>. . . I conclude, that he was misled by the change which
+            <note place="margin">[p. 336]</note>words had undergone in their accents since the days of
+            Chaucer, and by the seeming defects of measure which
+            frequently occur in the printed copies. I cannot pretend to say
+            what it was they called Riding Rhyme, but perhaps it might be
+            such as we see in the Northern Tale of Sir Thopas in Chaucer.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg>But nothing can be more regular than this sort of stanza, the
+            pause always falling just in the middle of those verses which
+            are of eight syllables, and at the end of those of six. I
+            imagine that it was this very regularity which seemed so
+            tedious to mine host of the Tabbarde, as to make him interrupt
+            Chaucer in the middle of his story. . . .
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 339]</note>But the Riding Rhyme I rather take to be that which is
+            confined to one measure, whatever that measure be, but not
+            to one rhythm; having sometimes more, sometimes fewer
+            syllables, and the pause hardly distinguishable, such as the
+            Prologue and History of Beryn, found in some MSS. of
+            Chaucer, and the Cook's Tale of Gamelyn, where the verses
+            have twelve, thirteen, or fourteen syllables, and the Cæsura on
+            the sixth, seventh, or eighth, as it happens. . . .
+            . . . . . . . . . . .</seg>
+            
+          <seg>Some Remarks on the Poems of John Lydgate.
+            <lb/><note place="margin">[p. 397]</note>I do not pretend to set him <add>[Lydgate]</add> on a level with his
+            master, Chaucer, but he certainly comes the nearest to him of
+            any contemporary writer that I am acquainted with. His
+            choice of expression, and the smoothness of his verse, far
+            surpass both Gower and Occleve. . . .
+            <lb/>. . . . . . . . . . .</seg>
+          
+          <milestone unit="page" n="421"/>
+            
+          <seg><note place="margin">[p. 401]</note>It is observable that in images of horror, and in a certain
+            terrible greatness, our author comes far behind Chaucer. . . .
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 402]</note>Lydgate seems to have been by nature of a more serious and
+            melancholy turn of mind than Chaucer; yet one here and
+            there meets with a stroke of satire and irony which does not
+            want humour, and it usually falls (as was the custom of those
+            times) either upon the women or on the clergy.</seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

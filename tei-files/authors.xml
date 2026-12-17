@@ -35,680 +35,449 @@
   </teiHeader>
   <standOff>
     <listPerson>
-      <person n="Acland" xml:id="Acland">
-        <persName>Acland, Arthur Herbert Dyke</persName>
-      </person>
       <person n="Adams" xml:id="Adams">
-        <persName>Adams, William Davenport</persName>
+        <persName>Adams, James</persName>
       </person>
-      <person n="Ainger" xml:id="Ainger">
-        <persName>Ainger, Alfred</persName>
+      <person n="Akenside" xml:id="Akenside">
+        <persName>Akenside, Mark</persName>
       </person>
-      <person n="Airy" xml:id="Airy">
-        <persName>Airy, Osmund</persName>
+      <person n="Alves" xml:id="Alves">
+        <persName>Alves, Robert</persName>
       </person>
-      <person n="Ames" xml:id="Ames">
-        <persName>Ames, Percy W.</persName>
+      <person n="Anderson" xml:id="Anderson">
+        <persName>Anderson, Robert</persName>
       </person>
-      <person n="Arnold" xml:id="Arnold">
-        <persName>Arnold, Matthew</persName>
+      <person n="Andrews" xml:id="Andrews">
+        <persName>Andrews, James Pettit</persName>
       </person>
-      <person n="Arnold" xml:id="ArnoldT">
-        <persName>Arnold, Thomas</persName>
+      <person n="Armstrong" xml:id="Armstrong">
+        <persName>Armstrong, John</persName>
       </person>
-      <person n="Axon" xml:id="Axon">
-        <persName>Axon, William Edward Armitage</persName>
+      <person n="Ash" xml:id="Ash">
+        <persName>Ash, John</persName>
       </person>
-      <person n="B." xml:id="B.">
-        <persName>B., F.</persName>
+      <person n="Astle" xml:id="Astle">
+        <persName>Astle, Thomas</persName>
       </person>
-      <person n="Bascom" xml:id="Bascom">
-        <persName>Bascom, John</persName>
+      <person n="Atticus" xml:id="Atticus">
+        <persName>Atticus</persName>
       </person>
-      <person n="Baskervill" xml:id="Baskervill">
-        <persName>Baskervill, William Malone</persName>
+      <person n="Barrett" xml:id="Barrett">
+        <persName>Barrett, William.</persName>
       </person>
-      <person n="Beeching" xml:id="Beeching">
-        <persName>Beeching, Henry</persName>
+      <person n="Barrington" xml:id="Barrington">
+        <persName>Barrington, Daines</persName>
       </person>
-      <person n="Beers" xml:id="Beers">
-        <persName>Beers, Henry Augustin</persName>
+      <person n="Barry" xml:id="Barry">
+        <persName>Barry, James</persName>
       </person>
-      <person n="Belinfante" xml:id="Belinfante">
-        <persName>Belinfante, L.</persName>
+      <person n="Baynes" xml:id="Baynes">
+        <persName>Baynes, John</persName>
       </person>
-      <person n="Bilderbech" xml:id="Bilderbech">
-        <persName>Bilderbech, J. B.</persName>
+      <person n="Beatniffe" xml:id="Beatniffe">
+        <persName>Beatniffe, Richard</persName>
       </person>
-      <person n="Blew" xml:id="Blew">
-        <persName>Blew, William John</persName>
+      <person n="Beattie" xml:id="Beattie">
+        <persName>Beattie, James</persName>
       </person>
-      <person n="Bloxam" xml:id="Bloxam">
-        <persName>Bloxam, W. M.</persName>
+      <person n="Berkenhout" xml:id="Berkenhout">
+        <persName>Berkenhout, John</persName>
       </person>
-      <person n="Bradley" xml:id="Bradley">
-        <persName>Bradley, Henry</persName>
+      <person n="Birch" xml:id="Birch">
+        <persName>Birch, Thomas</persName>
       </person>
-      <person n="Bradshaw" xml:id="Bradshaw">
-        <persName>Bradshaw, Henry</persName>
+      <person n="Boswell" xml:id="Boswell">
+        <persName>Boswell, James</persName>
       </person>
-      <person n="Brae" xml:id="Brae">
-        <persName>Brae, Andrew Edmund</persName>
+      <person n="Boyd" xml:id="Boyd">
+        <persName>Boyd, H[enry]</persName>
       </person>
-      <person n="Brand" xml:id="Brand">
-        <persName>Brand, John</persName>
-      </person>
-      <person n="Brewer" xml:id="Brewer">
-        <persName>Brewer, Ebenezer Cobham</persName>
-      </person>
-      <person n="Bridges" xml:id="Bridges">
-        <persName>Bridges, Robert</persName>
-      </person>
-      <person n="Bright" xml:id="Bright">
-        <persName>Bright, James</persName>
+      <person n="Bromley" xml:id="Bromley">
+        <persName>Bromley, Henry</persName>
       </person>
       <person n="Brooke" xml:id="Brooke">
-        <persName>Brooke, Stopford</persName>
+        <persName>Brooke, Henry</persName>
       </person>
-      <person n="Brown" xml:id="Brown">
-        <persName>Brown, John Thomas Toshach</persName>
+      <person n="Bruckner" xml:id="Bruckner">
+        <persName>Bruckner, John</persName>
       </person>
-      <person n="Browne" xml:id="Browne">
-        <persName>Browne, William Hand</persName>
+      <person n="Bryant" xml:id="Bryant">
+        <persName>Bryant, Jacob</persName>
       </person>
-      <person n="Buchheim" xml:id="Buchheim">
-        <persName>Buchheim, Carl Adolf</persName>
+      <person n="Brydges" xml:id="Brydges">
+        <persName>Brydges, Samuel Egerton</persName>
       </person>
-      <person n="Calder" xml:id="Calder">
-        <persName>Calder, William</persName>
+      <person n="Burke" xml:id="Burke">
+        <persName>Burke, Edmund</persName>
       </person>
-      <person n="Carpenter" xml:id="Carpenter">
-        <persName>Carpenter, Frederic Ives</persName>
+      <person n="Burney" xml:id="Burney">
+        <persName>Burney, Charles</persName>
       </person>
-      <person n="Carpenter" xml:id="CarpenterS">
-        <persName>Carpenter, Stephen Haskins</persName>
+      <person n="Callander" xml:id="Callander">
+        <persName>Callander, John</persName>
       </person>
-      <person n="Cartwright" xml:id="Cartwright">
-        <persName>Cartwright, James Joel</persName>
+      <person n="Capell" xml:id="Capell">
+        <persName>Capell, Edward</persName>
       </person>
-      <person n="Champneys" xml:id="Champneys">
-        <persName>Champneys, Arthur Charles</persName>
+      <person n="Carlisle" xml:id="Carlisle">
+        <persName>Carlisle, Frederick Howard</persName>
       </person>
-      <person n="Child" xml:id="Child">
-        <persName>Child, Clarence Griffin</persName>
+      <person n="Carter" xml:id="Carter">
+        <persName>Carter, Edmund</persName>
       </person>
-      <person n="Child" xml:id="ChildF">
-        <persName>Child, Francis James</persName>
+      <person n="Carter" xml:id="CarterE">
+        <persName>Carter, Elizabeth</persName>
       </person>
-      <person n="Child" xml:id="ChildR">
-        <persName>Child, R. F.</persName>
+      <person n="Chatterton" xml:id="Chatterton">
+        <persName>Chatterton, Thomas</persName>
       </person>
-      <person n="Clarke" xml:id="Clarke">
-        <persName>Clarke, Charles Cowden</persName>
+      <person n="Chaucer" xml:id="Chaucer">
+        <persName>Chaucer, Geoffrey</persName>
       </person>
-      <person n="Clarke" xml:id="ClarkeF">
-        <persName>Clarke, Frederick</persName>
+      <person n="Church" xml:id="Church">
+        <persName>Church, Ralph</persName>
       </person>
-      <person n="Collins" xml:id="Collins">
-        <persName>Collins, John Churton</persName>
+      <person n="Cibber" xml:id="Cibber">
+        <persName>Cibber, Theophilus</persName>
       </person>
-      <person n="Cook" xml:id="Cook">
-        <persName>Cook, Albert Stanburrough</persName>
+      <person n="Colman" xml:id="Colman">
+        <persName>Colman, George</persName>
       </person>
-      <person n="Coote" xml:id="Coote">
-        <persName>Coote, Charles Henry</persName>
+      <person n="Cooke" xml:id="Cooke">
+        <persName>Cooke, William</persName>
       </person>
-      <person n="Corson" xml:id="Corson">
-        <persName>Corson, Hiram</persName>
+      <person n="Cowper" xml:id="Cowper">
+        <persName>Cowper, William</persName>
       </person>
-      <person n="Courthope" xml:id="Courthope">
-        <persName>Courthope, William John</persName>
+      <person n="Craven" xml:id="Craven">
+        <persName>Craven, Elizabeth</persName>
       </person>
-      <person n="Courtney" xml:id="Courtney">
-        <persName>Courtney, William Prideaux</persName>
+      <person n="Dalrymple" xml:id="Dalrymple">
+        <persName>Dalrymple, David</persName>
       </person>
-      <person n="Cowell" xml:id="Cowell">
-        <persName>Cowell, Robert Corlett</persName>
+      <person n="Dalrymple" xml:id="DalrympleH">
+        <persName>Dalrymple, Hugh</persName>
       </person>
-      <person n="Dawson" xml:id="Dawson">
-        <persName>Dawson, George</persName>
+      <person n="Dampier" xml:id="Dampier">
+        <persName>Dampier, Henry? or Woodward, Dr, of Bath ?</persName>
       </person>
-      <person n="De Vere" xml:id="DeVere">
-        <persName>De Vere, Aubrey Thomas</persName>
+      <person n="Darby" xml:id="Darby">
+        <persName>Darby, Samuel</persName>
       </person>
-      <person n="Digby" xml:id="Digby">
-        <persName>Digby, Kenelm Henry</persName>
+      <person n="Dilly" xml:id="Dilly">
+        <persName>Dilly, Edward</persName>
       </person>
-      <person n="Dodge" xml:id="Dodge">
-        <persName>Dodge, Daniel Kilham</persName>
+      <person n="Disraeli" xml:id="Disraeli">
+        <persName>Disraeli, Isaac</persName>
       </person>
-      <person n="Dowden" xml:id="Dowden">
-        <persName>Dowden, Edward</persName>
+      <person n="Dobson" xml:id="Dobson">
+        <persName>Dobson, Susannah</persName>
       </person>
-      <person n="Dulcken" xml:id="Dulcken">
-        <persName>Dulcken, Henry William</persName>
+      <person n="Dodsley" xml:id="Dodsley">
+        <persName>Dodsley, James</persName>
       </person>
-      <person n="Earle" xml:id="Earle">
-        <persName>Earle, John</persName>
+      <person n="Dr" xml:id="Dr">
+        <persName>Dr, Darrell</persName>
       </person>
-      <person n="Earwaker" xml:id="Earwaker">
-        <persName>Earwaker, John Parsons</persName>
+      <person n="Ducarel" xml:id="Ducarel">
+        <persName>Ducarel, Andrew</persName>
       </person>
-      <person n="Eckenstein" xml:id="Eckenstein">
-        <persName>Eckenstein, Lina</persName>
+      <person n="Duncombe" xml:id="Duncombe">
+        <persName>Duncombe, John</persName>
       </person>
-      <person n="Ellis" xml:id="Ellis">
-        <persName>Ellis, Alexander John</persName>
+      <person n="Dunkin" xml:id="Dunkin">
+        <persName>Dunkin, William</persName>
       </person>
-      <person n="Ellis" xml:id="EllisF">
-        <persName>Ellis, Frederick Startridge</persName>
+      <person n="Falconer" xml:id="Falconer">
+        <persName>Falconer, T.</persName>
       </person>
-      <person n="Emerson" xml:id="Emerson">
-        <persName>Emerson, Oliver Farrar</persName>
+      <person n="Farmer" xml:id="Farmer">
+        <persName>Farmer, Richard</persName>
       </person>
-      <person n="Ferguson" xml:id="Ferguson">
-        <persName>Ferguson, Richard Saul</persName>
+      <person n="Fawkes" xml:id="Fawkes">
+        <persName>Fawkes, Francis</persName>
       </person>
-      <person n="FitzGerald" xml:id="FitzGerald">
-        <persName>FitzGerald, Edward</persName>
+      <person n="Fellowes" xml:id="Fellowes">
+        <persName>Fellowes, Robert</persName>
       </person>
-      <person n="Fleay" xml:id="Fleay">
-        <persName>Fleay, Frederick Gard</persName>
+      <person n="Garrick" xml:id="Garrick">
+        <persName>Garrick, David</persName>
       </person>
-      <person n="Flügel" xml:id="Flügel">
-        <persName>Flügel, Ewald</persName>
+      <person n="Gibbon" xml:id="Gibbon">
+        <persName>Gibbon, Edward</persName>
       </person>
-      <person n="Francis" xml:id="Francis">
-        <persName>Francis, Henry Thomas</persName>
+      <person n="Gilpin" xml:id="Gilpin">
+        <persName>Gilpin, John</persName>
       </person>
-      <person n="Furnivall" xml:id="Furnivall">
-        <persName>Furnivall, Frederick James</persName>
+      <person n="Godolphin" xml:id="Godolphin">
+        <persName>Godolphin, Francis</persName>
       </person>
-      <person n="Furst" xml:id="Furst">
-        <persName>Furst, Clyde Bowman</persName>
+      <person n="Goldsmith" xml:id="Goldsmith">
+        <persName>Goldsmith, Oliver</persName>
       </person>
-      <person n="Galton" xml:id="Galton">
-        <persName>Galton, Francis</persName>
+      <person n="Gough" xml:id="Gough">
+        <persName>Gough, Richard</persName>
       </person>
-      <person n="Garrett" xml:id="Garrett">
-        <persName>Garrett, Alfred Cope</persName>
+      <person n="Granger" xml:id="Granger">
+        <persName>Granger, James</persName>
       </person>
-      <person n="Gilman" xml:id="Gilman">
-        <persName>Gilman, Arthur</persName>
+      <person n="Graves" xml:id="Graves">
+        <persName>Graves, Richard</persName>
       </person>
-      <person n="Glauning" xml:id="Glauning">
-        <persName>Glauning, Otto</persName>
-      </person>
-      <person n="Gollancz" xml:id="Gollancz">
-        <persName>Gollancz, Israel</persName>
-      </person>
-      <person n="Grant" xml:id="Grant">
-        <persName>Grant, Charles</persName>
+      <person n="Gray" xml:id="Gray">
+        <persName>Gray, Thomas</persName>
       </person>
       <person n="Green" xml:id="Green">
-        <persName>Green, John Richard</persName>
+        <persName>Green, Edward Burnaby</persName>
       </person>
-      <person n="Greenough White" xml:id="GreenoughWhite">
-        <persName>Greenough White</persName>
+      <person n="Gregory" xml:id="Gregory">
+        <persName>Gregory, George</persName>
       </person>
-      <person n="Gummere" xml:id="Gummere">
-        <persName>Gummere, Francis Barton</persName>
+      <person n="Grey" xml:id="Grey">
+        <persName>Grey, Zachary</persName>
       </person>
-      <person n="Hales" xml:id="Hales">
-        <persName>Hales, John</persName>
+      <person n="Grose" xml:id="Grose">
+        <persName>Grose, Francis</persName>
       </person>
-      <person n="Hales" xml:id="HalesJ">
-        <persName>Hales, John Wesley</persName>
-      </person>
-      <person n="Hamilton" xml:id="Hamilton">
-        <persName>Hamilton, Walter</persName>
+      <person n="Hanbury-Williams" xml:id="Hanbury-Williams">
+        <persName>Hanbury-Williams, Charles</persName>
       </person>
       <person n="Harris" xml:id="Harris">
-        <persName>Harris, George, LL.D.</persName>
+        <persName>Harris, James</persName>
       </person>
-      <person n="Harrison" xml:id="Harrison">
-        <persName>Harrison, Frederic</persName>
+      <person n="Hawkins" xml:id="Hawkins">
+        <persName>Hawkins, John</persName>
       </person>
-      <person n="Hart" xml:id="Hart">
-        <persName>Hart, James Morgan</persName>
+      <person n="Haworth" xml:id="Haworth">
+        <persName>Haworth, Dr</persName>
       </person>
-      <person n="Hartshorne" xml:id="Hartshorne">
-        <persName>Hartshorne, Albert</persName>
+      <person n="Hayley" xml:id="Hayley">
+        <persName>Hayley, William</persName>
       </person>
-      <person n="Harvey" xml:id="Harvey">
-        <persName>Harvey, W. W.</persName>
-      </person>
-      <person n="Haweis" xml:id="Haweis">
-        <persName>Haweis, Hugh Reginald</persName>
-      </person>
-      <person n="Haweis" xml:id="HaweisM">
-        <persName>Haweis, Mary Eliza Joy</persName>
-      </person>
-      <person n="Hazlitt" xml:id="Hazlitt">
-        <persName>Hazlitt, William Carew</persName>
+      <person n="Headley" xml:id="Headley">
+        <persName>Headley, Henry</persName>
       </person>
       <person n="Heath" xml:id="Heath">
-        <persName>Heath, Henry Frank</persName>
+        <persName>Heath, Benjamin</persName>
       </person>
-      <person n="Hempl" xml:id="Hempl">
-        <persName>Hempl, George</persName>
+      <person n="Henry" xml:id="Henry">
+        <persName>Henry, Robert</persName>
       </person>
-      <person n="Henley" xml:id="Henley">
-        <persName>Henley, William Ernest</persName>
+      <person n="Herbert" xml:id="Herbert">
+        <persName>Herbert, William</persName>
       </person>
-      <person n="Henneman" xml:id="Henneman">
-        <persName>Henneman, John Bell</persName>
+      <person n="Hickford" xml:id="Hickford">
+        <persName>Hickford, Rayner</persName>
       </person>
-      <person n="Herdman" xml:id="Herdman">
-        <persName>Herdman, H. H., Jr.</persName>
-      </person>
-      <person n="Herford" xml:id="Herford">
-        <persName>Herford, Charles Harold</persName>
-      </person>
-      <person n="Hill" xml:id="Hill">
-        <persName>Hill, Arthur</persName>
-      </person>
-      <person n="Hinckley" xml:id="Hinckley">
-        <persName>Hinckley, Henry Barrett</persName>
-      </person>
-      <person n="Hodson" xml:id="Hodson">
-        <persName>Hodson, Elmer Reed</persName>
-      </person>
-      <person n="Hornby" xml:id="Hornby">
-        <persName>Hornby, Charles Harry St. John</persName>
+      <person n="Hoole" xml:id="Hoole">
+        <persName>Hoole, John</persName>
       </person>
       <person n="Horne" xml:id="Horne">
-        <persName>Horne, Richard Henry</persName>
+        <persName>Horne, John</persName>
       </person>
-      <person n="Horwood" xml:id="Horwood">
-        <persName>Horwood, Alfred John</persName>
+      <person n="Howard" xml:id="Howard">
+        <persName>Howard, Charles</persName>
       </person>
-      <person n="Hubbard" xml:id="Hubbard">
-        <persName>Hubbard, William</persName>
+      <person n="Huddesford" xml:id="Huddesford">
+        <persName>Huddesford, George</persName>
       </person>
-      <person n="Humphreys" xml:id="Humphreys">
-        <persName>Humphreys, Jennett</persName>
+      <person n="Hurd" xml:id="Hurd">
+        <persName>Hurd, Richard</persName>
       </person>
-      <person n="Hunt" xml:id="Hunt">
-        <persName>Hunt, Theodore Whitefield</persName>
+      <person n="Hutton" xml:id="Hutton">
+        <persName>Hutton, William</persName>
       </person>
-      <person n="Imbert-Terry" xml:id="Imbert-Terry">
-        <persName>Imbert-Terry, Henry Machu</persName>
+      <person n="Jacques" xml:id="Jacques">
+        <persName>Jacques</persName>
       </person>
-      <person n="Isberg" xml:id="Isberg">
-        <persName>Isberg, Carl</persName>
+      <person n="James" xml:id="James">
+        <persName>James, Thomas</persName>
       </person>
-      <person n="Jeaffreson" xml:id="Jeaffreson">
-        <persName>Jeaffreson, John Cordy</persName>
+      <person n="Jefferys" xml:id="Jefferys">
+        <persName>Jefferys, James</persName>
       </person>
-      <person n="John Saunders" xml:id="Saunders">
-        <persName>John Saunders</persName>
+      <person n="John" xml:id="John">
+        <persName>John, Billam,</persName>
       </person>
-      <person n="Jones" xml:id="Jones">
-        <persName>Jones, Winslow</persName>
+      <person n="Johnson" xml:id="Johnson">
+        <persName>Johnson, Samuel</persName>
       </person>
-      <person n="Jusserand" xml:id="Jusserand">
-        <persName>Jusserand, Jean Jules</persName>
+      <person n="Kippis" xml:id="Kippis">
+        <persName>Kippis, Andrew</persName>
       </person>
-      <person n="Kaluza" xml:id="Kaluza">
-        <persName>Kaluza, Max</persName>
+      <person n="Knox" xml:id="Knox">
+        <persName>Knox, Vicesimus</persName>
       </person>
-      <person n="Kelly" xml:id="Kelly">
-        <persName>Kelly, E. R. (editor)</persName>
+      <person n="Lamb" xml:id="Lamb">
+        <persName>Lamb, Charles</persName>
       </person>
-      <person n="Ker" xml:id="Ker">
-        <persName>Ker, William Paton</persName>
+      <person n="Lee" xml:id="Lee">
+        <persName>Lee, Harriet</persName>
       </person>
-      <person n="Kittredge" xml:id="Kittredge">
-        <persName>Kittredge, George Lyman</persName>
+      <person n="Lipscomb" xml:id="Lipscomb">
+        <persName>Lipscomb, William</persName>
       </person>
-      <person n="Klaeber" xml:id="Klaeber">
-        <persName>Klaeber, Frederick</persName>
+      <person n="Lloyd" xml:id="Lloyd">
+        <persName>Lloyd, Robert</persName>
       </person>
-      <person n="Kloeber" xml:id="Kloeber">
-        <persName>Kloeber, Frederick</persName>
+      <person n="Lodge" xml:id="Lodge">
+        <persName>Lodge, Edmund</persName>
       </person>
-      <person n="Knight" xml:id="Knight">
-        <persName>Knight, Charles</persName>
+      <person n="Lowth" xml:id="Lowth">
+        <persName>Lowth, Robert</persName>
       </person>
-      <person n="Koch" xml:id="Koch">
-        <persName>Koch, John</persName>
+      <person n="Malone" xml:id="Malone">
+        <persName>Malone, Edmond</persName>
       </person>
-      <person n="L'Estrange" xml:id="LEstrange">
-        <persName>L'Estrange, Alfred Guy Kingan</persName>
+      <person n="Manners" xml:id="Manners">
+        <persName>Manners, Catherine Rebecca</persName>
       </person>
-      <person n="Lang" xml:id="Lang">
-        <persName>Lang, Andrew</persName>
+      <person n="Mason" xml:id="Mason">
+        <persName>Mason, George</persName>
       </person>
-      <person n="Lanier" xml:id="Lanier">
-        <persName>Lanier, Sidney</persName>
+      <person n="Massey" xml:id="Massey">
+        <persName>Massey, William</persName>
       </person>
-      <person n="Liddell" xml:id="Liddell">
-        <persName>Liddell, Mark Harvey</persName>
+      <person n="Mathias" xml:id="Mathias">
+        <persName>Mathias, Thomas James</persName>
       </person>
-      <person n="Logeman" xml:id="Logeman">
-        <persName>Logeman, Henri</persName>
+      <person n="Maty" xml:id="Maty">
+        <persName>Maty, Paul Henry</persName>
       </person>
-      <person n="Longfellow" xml:id="Longfellow">
-        <persName>Longfellow, Henry Wadsworth</persName>
+      <person n="Meen" xml:id="Meen">
+        <persName>Meen, Henry</persName>
       </person>
-      <person n="Lounsbury" xml:id="Lounsbury">
-        <persName>Lounsbury, Thomas</persName>
+      <person n="Milles" xml:id="Milles">
+        <persName>Milles, Jeremiah</persName>
       </person>
-      <person n="Lowell" xml:id="Lowell">
-        <persName>Lowell, James Russell</persName>
+      <person n="Morell" xml:id="Morell">
+        <persName>Morell, Thomas</persName>
       </person>
-      <person n="Lyons" xml:id="Lyons">
-        <persName>Lyons, Ponsonby Annesley</persName>
+      <person n="Mortimer" xml:id="Mortimer">
+        <persName>Mortimer, John Hamilton</persName>
       </person>
-      <person n="MacCallum" xml:id="MacCallum">
-        <persName>MacCallum, Mungo William</persName>
+      <person n="Neve" xml:id="Neve">
+        <persName>Neve, Philip</persName>
       </person>
-      <person n="Macaulay" xml:id="Macaulay">
-        <persName>Macaulay, George Campbell</persName>
+      <person n="Parkin" xml:id="Parkin">
+        <persName>Parkin, Charles</persName>
       </person>
-      <person n="Mackail" xml:id="Mackail">
-        <persName>Mackail, John William</persName>
+      <person n="Payne" xml:id="Payne">
+        <persName>Payne, J[ohn]</persName>
       </person>
-      <person n="Manly" xml:id="Manly">
-        <persName>Manly, John Matthews</persName>
+      <person n="Pegge" xml:id="Pegge">
+        <persName>Pegge, Samuel</persName>
       </person>
-      <person n="March" xml:id="March">
-        <persName>March, Francis Andrew</persName>
+      <person n="Penn" xml:id="Penn">
+        <persName>Penn, John</persName>
       </person>
-      <person n="Marshall" xml:id="Marshall">
-        <persName>Marshall, J.</persName>
+      <person n="Percy" xml:id="Percy">
+        <persName>Percy, Thomas</persName>
       </person>
-      <person n="Mather" xml:id="Mather">
-        <persName>Mather, Frank Jewett</persName>
+      <person n="Pinkerton" xml:id="Pinkerton">
+        <persName>Pinkerton, John</persName>
       </person>
-      <person n="McClumpha" xml:id="McClumpha">
-        <persName>McClumpha, Charles Flint</persName>
+      <person n="Powell [?]" xml:id="Powell">
+        <persName>Powell [?]</persName>
       </person>
-      <person n="McKnight" xml:id="McKnight">
-        <persName>McKnight, George Harley</persName>
+      <person n="Reed" xml:id="Reed">
+        <persName>Reed, Isaac</persName>
       </person>
-      <person n="Mead" xml:id="Mead">
-        <persName>Mead, William Edward</persName>
+      <person n="Reeve" xml:id="Reeve">
+        <persName>Reeve, Clara</persName>
       </person>
-      <person n="Meiklejohn" xml:id="Meiklejohn">
-        <persName>Meiklejohn, John Miller Dow</persName>
+      <person n="Rider" xml:id="Rider">
+        <persName>Rider, W.</persName>
       </person>
-      <person n="Meredith" xml:id="Meredith">
-        <persName>Meredith, George</persName>
+      <person n="Ritson" xml:id="Ritson">
+        <persName>Ritson, Joseph</persName>
       </person>
-      <person n="Minto" xml:id="Minto">
-        <persName>Minto, William</persName>
+      <person n="Rogers" xml:id="Rogers">
+        <persName>Rogers, Charles</persName>
       </person>
-      <person n="Mitchell" xml:id="Mitchell">
-        <persName>Mitchell, James</persName>
+      <person n="Ruffhead" xml:id="Ruffhead">
+        <persName>Ruffhead, Owen</persName>
       </person>
-      <person n="Moorman" xml:id="Moorman">
-        <persName>Moorman, Frederic William</persName>
+      <person n="Sanders" xml:id="Sanders">
+        <persName>Sanders, Robert</persName>
       </person>
-      <person n="Morgan" xml:id="Morgan">
-        <persName>Morgan, H. H.</persName>
+      <person n="Seward" xml:id="Seward">
+        <persName>Seward, Anna</persName>
       </person>
-      <person n="Morley" xml:id="Morley">
-        <persName>Morley, Henry</persName>
-      </person>
-      <person n="Morris" xml:id="Morris">
-        <persName>Morris, Richard</persName>
-      </person>
-      <person n="Morris" xml:id="MorrisW">
-        <persName>Morris, William</persName>
-      </person>
-      <person n="Mott" xml:id="Mott">
-        <persName>Mott, Lewis Freeman</persName>
-      </person>
-      <person n="Murray" xml:id="Murray">
-        <persName>Murray, James</persName>
-      </person>
-      <person n="Neilson" xml:id="Neilson">
-        <persName>Neilson, William Allan</persName>
-      </person>
-      <person n="Newcombe" xml:id="Newcombe">
-        <persName>Newcombe, Alphonso G.</persName>
-      </person>
-      <person n="Oliphant" xml:id="Oliphant">
-        <persName>Oliphant, Margaret</persName>
-      </person>
-      <person n="Palgrave" xml:id="Palgrave">
-        <persName>Palgrave, Francis Turner</persName>
-      </person>
-      <person n="Pancoast" xml:id="Pancoast">
-        <persName>Pancoast, Henry Spackman</persName>
-      </person>
-      <person n="Pater" xml:id="Pater">
-        <persName>Pater, Walter</persName>
-      </person>
-      <person n="Paton" xml:id="Paton">
-        <persName>Paton, Frederick Noel</persName>
-      </person>
-      <person n="Peacock" xml:id="Peacock">
-        <persName>Peacock, Edward</persName>
-      </person>
-      <person n="Pemberton" xml:id="Pemberton">
-        <persName>Pemberton, Caroline</persName>
-      </person>
-      <person n="Petersen" xml:id="Petersen">
-        <persName>Petersen, Kate Oelzner</persName>
-      </person>
-      <person n="Phillips" xml:id="Phillips">
-        <persName>Phillips, Maude Gillette</persName>
-      </person>
-      <person n="Pitt-Taylor" xml:id="Pitt-Taylor">
-        <persName>Pitt-Taylor, Frank</persName>
-      </person>
-      <person n="Plumptre" xml:id="Plumptre">
-        <persName>Plumptre, Edward Hayes</persName>
-      </person>
-      <person n="Pollard" xml:id="Pollard">
-        <persName>Pollard, Alfred William</persName>
-      </person>
-      <person n="Poole" xml:id="Poole">
-        <persName>Poole, Henry</persName>
-      </person>
-      <person n="Posnett" xml:id="Posnett">
-        <persName>Posnett, Hutcheson Macaulay</persName>
-      </person>
-      <person n="Pound" xml:id="Pound">
-        <persName>Pound, Louise</persName>
-      </person>
-      <person n="Price" xml:id="Price">
-        <persName>Price, Thomas R.</persName>
-      </person>
-      <person n="Purves" xml:id="Purves">
-        <persName>Purves, David Laing</persName>
-      </person>
-      <person n="Quiller-Couch" xml:id="Quiller-Couch">
-        <persName>Quiller-Couch, Arthur</persName>
-      </person>
-      <person n="R. B. Sheridan Knowles" xml:id="SheridanKnowles">
-        <persName>R. B. Sheridan Knowles</persName>
-      </person>
-      <person n="Raleigh" xml:id="Raleigh">
-        <persName>Raleigh, Walter</persName>
-      </person>
-      <person n="Rambeau" xml:id="Rambeau">
-        <persName>Rambeau, Adolf</persName>
-      </person>
-      <person n="Ramsay" xml:id="Ramsay">
-        <persName>Ramsay, J. H.</persName>
-      </person>
-      <person n="Rands" xml:id="Rands">
-        <persName>Rands, William Brighty</persName>
-      </person>
-      <person n="Riley" xml:id="Riley">
-        <persName>Riley, Henry Thomas</persName>
-      </person>
-      <person n="Ripley" xml:id="Ripley">
-        <persName>Ripley, George</persName>
-      </person>
-      <person n="Robertson" xml:id="Robertson">
-        <persName>Robertson, James Logie</persName>
-      </person>
-      <person n="Romilly" xml:id="Romilly">
-        <persName>Romilly, John</persName>
-      </person>
-      <person n="Ross" xml:id="Ross">
-        <persName>Ross, Charles Henry</persName>
-      </person>
-      <person n="Rossetti" xml:id="Rossetti">
-        <persName>Rossetti, William Michael</persName>
-      </person>
-      <person n="Round" xml:id="Round">
-        <persName>Round, John Horace</persName>
-      </person>
-      <person n="Ruskin" xml:id="Ruskin">
-        <persName>Ruskin, John</persName>
-      </person>
-      <person n="Russell" xml:id="Russell">
-        <persName>Russell, William Clark</persName>
-      </person>
-      <person n="Rye" xml:id="Rye">
-        <persName>Rye, Walter</persName>
-      </person>
-      <person n="Saintsbury" xml:id="Saintsbury">
-        <persName>Saintsbury, George</persName>
-      </person>
-      <person n="Sanborn" xml:id="Sanborn">
-        <persName>Sanborn, Kate</persName>
-      </person>
-      <person n="Schelling" xml:id="Schelling">
-        <persName>Schelling, Felix Emanuel</persName>
-      </person>
-      <person n="Schofield" xml:id="Schofield">
-        <persName>Schofield, William Henry</persName>
-      </person>
-      <person n="Scott" xml:id="Scott">
-        <persName>Scott, Edward John Long</persName>
-      </person>
-      <person n="Selby" xml:id="Selby">
-        <persName>Selby, Walford Dakin</persName>
-      </person>
-      <person n="Seymour" xml:id="Seymour">
-        <persName>Seymour, Mary</persName>
-      </person>
-      <person n="Shairp" xml:id="Shairp">
-        <persName>Shairp, John Campbell</persName>
-      </person>
-      <person n="Sharp" xml:id="Sharp">
-        <persName>Sharp, Robert Farquharson</persName>
-      </person>
-      <person n="Sheppard" xml:id="Sheppard">
-        <persName>Sheppard, Joseph Brigstocke</persName>
-      </person>
-      <person n="Shipley" xml:id="Shipley">
-        <persName>Shipley, George</persName>
-      </person>
-      <person n="Skeat" xml:id="Skeat">
-        <persName>Skeat, Walter William</persName>
+      <person n="Shaw" xml:id="Shaw">
+        <persName>Shaw, Stebbing</persName>
       </person>
       <person n="Smith" xml:id="Smith">
-        <persName>Smith, Charles Alphonso</persName>
+        <persName>Smith, John Thomas</persName>
       </person>
-      <person n="Snell" xml:id="Snell">
-        <persName>Snell, Frederick John</persName>
+      <person n="Spence" xml:id="Spence">
+        <persName>Spence, Joseph</persName>
       </person>
-      <person n="Spielmann" xml:id="Spielmann">
-        <persName>Spielmann, Mabel Henrietta</persName>
+      <person n="Steevens" xml:id="Steevens">
+        <persName>Steevens, George</persName>
       </person>
-      <person n="Statham" xml:id="Statham">
-        <persName>Statham, Henry Heathcote</persName>
+      <person n="Sterling" xml:id="Sterling">
+        <persName>Sterling, Joseph</persName>
       </person>
-      <person n="Stempel" xml:id="Stempel">
-        <persName>Stempel, Guido</persName>
+      <person n="Strutt" xml:id="Strutt">
+        <persName>Strutt, Joseph</persName>
       </person>
-      <person n="Stevenson" xml:id="Stevenson">
-        <persName>Stevenson, Jos</persName>
+      <person n="Thomas" xml:id="Thomas">
+        <persName>Thomas, William</persName>
       </person>
-      <person n="Stewart" xml:id="Stewart">
-        <persName>Stewart, Hugh Fraser</persName>
+      <person n="Thompson" xml:id="Thompson">
+        <persName>Thompson, William</persName>
       </person>
-      <person n="Storr" xml:id="Storr">
-        <persName>Storr, Francis</persName>
+      <person n="Tooke" xml:id="Tooke">
+        <persName>Tooke, John Horne</persName>
       </person>
-      <person n="Stuart" xml:id="Stuart">
-        <persName>Stuart, John</persName>
+      <person n="Tyrwhitt" xml:id="Tyrwhitt">
+        <persName>Tyrwhitt, Thomas</persName>
       </person>
-      <person n="Swiggett" xml:id="Swiggett">
-        <persName>Swiggett, Glen Levin</persName>
-      </person>
-      <person n="Swinburne" xml:id="Swinburne">
-        <persName>Swinburne, Algernon Charles</persName>
-      </person>
-      <person n="Taylor" xml:id="Taylor">
-        <persName>Taylor, Frank Pitt</persName>
-      </person>
-      <person n="Thom" xml:id="Thom">
-        <persName>Thom, William Taylor</persName>
-      </person>
-      <person n="Thoms" xml:id="Thoms">
-        <persName>Thoms, William</persName>
-      </person>
-      <person n="Todhunter" xml:id="Todhunter">
-        <persName>Todhunter, John</persName>
-      </person>
-      <person n="Toynbee" xml:id="Toynbee">
-        <persName>Toynbee, Paget</persName>
-      </person>
-      <person n="Trevelyan" xml:id="Trevelyan">
-        <persName>Trevelyan, George Macaulay</persName>
-      </person>
-      <person n="Triggs" xml:id="Triggs">
-        <persName>Triggs, Oscar Lovell</persName>
-      </person>
-      <person n="Tupper" xml:id="Tupper">
-        <persName>Tupper, Frederick</persName>
+      <person n="Tytler" xml:id="Tytler">
+        <persName>Tytler, William</persName>
       </person>
       <person n="Unknown" xml:id="Unknown">
         <persName>Unknown</persName>
       </person>
-      <person n="Waechter" xml:id="Waechter">
-        <persName>Waechter, Harriet</persName>
+      <person n="Unknown." xml:id="Unknown.">
+        <persName>Unknown.</persName>
       </person>
-      <person n="Ward" xml:id="Ward">
-        <persName>Ward, Adolphus William</persName>
+      <person n="Upton" xml:id="Upton">
+        <persName>Upton, John</persName>
       </person>
-      <person n="Ward" xml:id="WardH">
-        <persName>Ward, Harry Leigh Douglas</persName>
+      <person n="Waldron" xml:id="Waldron">
+        <persName>Waldron, Francis Godolphin</persName>
       </person>
-      <person n="Welsh" xml:id="Welsh">
-        <persName>Welsh, Alfred H.</persName>
+      <person n="Walpole" xml:id="Walpole">
+        <persName>Walpole, Horace</persName>
       </person>
-      <person n="Weymouth" xml:id="Weymouth">
-        <persName>Weymouth, Richard Francis</persName>
+      <person n="Warburton" xml:id="Warburton">
+        <persName>Warburton, William</persName>
       </person>
-      <person n="Wheatley" xml:id="Wheatley">
-        <persName>Wheatley, Henry Benjamin</persName>
+      <person n="Warton" xml:id="Warton">
+        <persName>Warton, Joseph</persName>
       </person>
-      <person n="Williams" xml:id="Williams">
-        <persName>Williams, Ralph Olmsted</persName>
+      <person n="Warton" xml:id="Warton">
+        <persName>Warton, Thomas</persName>
       </person>
-      <person n="Willis" xml:id="Willis">
-        <persName>Willis, Robert</persName>
+      <person n="White" xml:id="White">
+        <persName>White, James</persName>
       </person>
-      <person n="Willoughby" xml:id="Willoughby">
-        <persName>Willoughby, Edward Francis</persName>
+      <person n="William" xml:id="William">
+        <persName>William, Bell,</persName>
       </person>
-      <person n="Winckler" xml:id="Winckler">
-        <persName>Winckler, E.</persName>
+      <person n="Woodhouselee" xml:id="Woodhouselee">
+        <persName>Woodhouselee, Alexander Fraser Tytler</persName>
       </person>
-      <person n="Wood" xml:id="Wood">
-        <persName>Wood, Henry</persName>
+      <person n="Wordsworth" xml:id="Wordsworth">
+        <persName>Wordsworth, William</persName>
       </person>
-      <person n="Wright" xml:id="Wright">
-        <persName>Wright, Thomas</persName>
+      <person n="Young" xml:id="Young">
+        <persName>Young, Edward</persName>
       </person>
-      <person n="Wyld" xml:id="Wyld">
-        <persName>Wyld, Henry Cecil Kennedy</persName>
-      </person>
-      <person n="Zupitza" xml:id="Zupitza">
-        <persName>Zupitza, Julius</persName>
-      </person>
-      <person n="à̀ Beckett" xml:id="Beckett">
-        <persName>à̀ Beckett, Gilbert</persName>
+      <person n="[Editor of Gentleman's Magazine]" xml:id="[Editor of Gentleman's Magazine]">
+        <persName>[Editor of Gentleman's Magazine]</persName>
       </person>
     </listPerson>
   </standOff>

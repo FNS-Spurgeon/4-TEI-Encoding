@@ -1,7 +1,7 @@
 import os
 import xml.etree.ElementTree as ET
 
-list_folder = "../tei-files/supplement"
+list_folder = "../tei-files/vol1-1751-1800-xml"
 authors_xml = "../tei-files/authors.xml"
 list_author = []
 

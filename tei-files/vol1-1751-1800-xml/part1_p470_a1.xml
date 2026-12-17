@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/FNS-Spurgeon/4-TEI-Encoding/refs/heads/main/odd/tei_chaucerAllusions.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="part1_p470_a1">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1782, Joseph Warton. An Essay on the Genius and Writings of Pope.</title>
+        <respStmt>
+          <name xml:id="DS">Devani Singh</name>
+          <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="EL">Elina Leblanc</name>
+          <resp>Data modelling, OCR correction, text encoding and uploading in the database.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="JS">Jordan Skinner</name>
+          <resp>Corpus enhacement and verification of data accuracy. Control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="MA">Miranda Althaus</name>
+          <resp>Transcriptions proofreading.</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Project SNSF "Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities" (n°225925)</publisher>
+        <authority>Department of English Language and Literature, Faculty of Humanities, University of Geneva</authority>
+        <address>
+          <addrLine>12, boulevard des Philosophes</addrLine>
+          <addrLine>1205 Genève</addrLine>
+        </address>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/64037927">Warton, Joseph</author>
+            <date cert="high" when="1782">1782</date>
+            <title level="a">An Essay on the Genius and Writings of Pope.</title>
+          </analytic>
+          <monogr>
+            <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>
+            <author>Spurgeon, Caroline</author>
+            <note>We used the digitizations made by Google for the University of Michigan (Public Domain, Google-Digitized). The facsimile can be found on HathiTrust.<ptr target="https://hdl.handle.net/2027/mdp.39015066184931"/></note>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <publisher>University Press</publisher>
+              <date>1925</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+            <biblScope unit="part">I</biblScope>
+            <biblScope unit="page" source="https://hdl.handle.net/2027/mdp.39015016921887?urlappend=%3Bseq=666">470-471</biblScope>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The digital part of the SNSF project 'Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities' aims to create the first open-access database dedicated to the criticism and reception of Chaucer throughout history. It draws on the compilation and cataloguing work carried out by Professor Caroline Spurgeon (1869–1942) and collected in 'Five Hundred Years of Chaucer Criticism and Allusion'. This work consists of three volumes and a supplement, which will be systematically transcribed, corrected, enriched, encoded and published online, in order to facilitate future research and bring new perspectives to light.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The original spelling and punctuation are retained. Meaningful layouts are reproduced, i.e. verses, printed marginalia, dots lines, tables, etc. However, we do not consider, the line breaks for prose, the columns or the curly brackets. The same rules apply for special characters and glyphs. Otiose letters are normalised, as well as spaces before punctuation marks.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="FoNDUE" version="0.1">
+          <label>FoNDUE</label>
+          <ptr target="https://fondue.unige.ch/"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass>
+        <catRef scheme="#criticism" target="#pathos"/>
+        <catRef scheme="#modernizations" target="#pope"/>
+        <catRef scheme="#works" target="#knightTale"/>
+        <catRef scheme="#works" target="#frameOrder"/>
+        <catRef scheme="#works" target="#criticism"/>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-08" who="#EL">Creation of the TEI file and enrichment of data</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="allusion">
+        <milestone unit="page" n="470"/>
+        
+        <ab type="imprint">1782. Warton, Joseph. <hi rend="italic">An Essay on the Genius and Writings of Pope</hi>, in two vols. Fourth edition corrected: vol. i, sect. vii, pp. 348-57, 378 note, 412-14; vol. ii, sect. viii, pp. 7-12, 30.</ab>
+        
+        <ab type="quotation">
+          <seg type="editorialNote">[Warton published the 1st vol. in 1756, q.v. above, p. 412, but the 2nd vol. did not appear till 1782. The Chaucer references down to end of sect. vi are identical in the edns. of 1756 and 1782, therefore under this latter date only the new references are given from sect. vii onwards. The most important part of Warton's Chaucer criticism is here reprinted, but not quite in full.]</seg>
+          
+          <seg><note place="margin">[vol i, p. 348]</note>Of the Temple of Fame, from CHAUCER.</seg>
+            
+          <seg><note place="margin">[p. 349]</note>. . . It was to the Italians we owed anything that could
+            be called poetry: from whom Chaucer, imitated by Pope in
+            this vision, copied largely, . . . and to which Italians he is
+            perpetually owning his obligations, particularly to Boccace
+            and Petrarch. . . .</seg>
+            
+          <seg><note place="margin">[p. 351]</note>But whatever Chaucer might copy from the Italians, yet
+            the artful and entertaining plan of his Canterbury Tales, was
+            purely original and his own. This admirable piece, even
+            exclusive of its poetry, is highly valuable, as it preserves to
+            us the liveliest and exactest picture of the manners, customs,
+            characters, and habits of our forefathers, whom he has brought
+            before our eyes acting as on a stage, suitably to their different
+            <note place="margin">[p. 352]</note>orders and employments. With these portraits the driest
+            must be delighted; by this plan, he has more judiciously con¬
+            nected these stories which the guests relate, than Boccace has
+            done his novels: whom he has imitated, if not excelled, in
+            the variety of the subjects of his tales. It is a common mis¬
+            take, that Chaucer’s excellence lay in his manner of treating
+            light and ridiculous subjects; for whoever will attentively
+            consider the noble poem of Palamon and Arcite, will be con¬
+            vinced that he equally excels in the pathetic and the sublime.
+            It has been but lately proved that the Palamon and Arcite of
+            Chaucer, is taken from the Theseida of Boccace . . . I cannot
+            forbear expressing my surprise, that the circumstance of
+            Chaucer's borrowing this tale should have remained so long
+            unobserved, when it is so plainly and positively mentioned in
+            <note place="margin">[p. 353]</note>a book so very common, as the Memoirs of <hi rend="italic">Niceron</hi> <add>[1736]</add>.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 355]</note>. . . The French are perpetually boasting, that they have
+            been our masters in many of the polite arts, and made earlier
+            improvements in literature. But it may be asked, what
+            cotemporary poet can they name to stand in competition with
+            Chaucer, except William de Loris? . . . I can find none of
+            this age, but barren chroniclers, and harsh romancers in rhime,
+            
+            <milestone unit="page" n="471"/>
+            
+            without the elegance, elevation, invention, or harmony of
+            Chaucer . . .
+            <lb/>. . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 356]</note>The House of Fame, as Chaucer entitled his piece, gave the
+            hint, as we observed, of the poem before us, though the design
+            is in truth improved and heightened by the masterly hand of
+            POPE. . . .
+            <lb/>. . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[vol ii, p. 7]</note>The Wife of Bath, is the other piece of Chaucer which Pope
+            selected to imitate: One cannot but wonder at his choice,
+            which perhaps nothing but his youth could excuse. . . .
+            Chaucer afforded him many subjects of a more serious and
+            sublime species; and it were to be wished, Pope had exercised
+            his pencil on the pathetic story of the patience of Grisilda,
+            or Troilus and Cressida, or the complaint of the black
+            knight; or, above all, on Cambuscan and Canace. From the
+            accidental circumstance of Dryden and Pope’s having copied
+            the gay and ludicrous parts of Chaucer, the common notion
+            <note place="margin">[p. 8]</note>seems to have arisen, that Chaucer's vein of poetry was chiefly
+            turned to the light and the ridiculous.<note type="footnote" n="1"><add>[Note by Warton.]</add> Cowley is said to have despised Chaucer. I am
+              not surprized at this strange judgment. Cowley was indisputably a
+              Genius, but his taste was perverted and narrowed by a love of witticisms.
+              <add>[See above, 1700, Dryden, p. 280, below, 1795, D’Israeli, p. 496, and
+              Cowley, App. A., n.a. 1667.]</add></note> But they who look into
+            Chaucer, will soon be convinced of this prevailing prejudice, and
+            will find his comic vein, like that of Shakespear, to be only like
+            one of mercury, imperceptibly mingled with a mine of gold.</seg>
+            
+          <seg>CHAUCER is highly extolled by Dryden in the spirited and
+            pleasing preface to his Fables . . .</seg>
+            
+          <seg type="gloss">[here Warton quotes Dryden, q.v. above, 1700, pp. 272-85.]</seg>
+            
+          <seg type="editorialNote">[In this year also appeared vol. ii, which had been in print for over twenty years
+            (see Preface). It was issued with the 3rd edn. of vol. i, and begins with section viii,
+            the Chaucer references are pp. 3-8, 29, 60-2, 69-75, 92, 318. On p. 6 (corresponding
+            to p. 352 above) the reference to Niceron is omitted, but the following is given:]</seg>
+            
+          <seg>I have lately met with an elegy in Joannes Secundus
+            occasioned by this Story; it is in his third book, and is thus
+            intitled:<note type="footnote" n="[2]">[Eleg. 15.]</note> 'In Historiam de rebus a Theseo gestis duorumque
+            rivalium certamine, Gallicis numeris ab illustri quadam
+            Matrona suavissime conscriptam.' Perhaps this compliment
+            was addressed to Madame de Scudery, who is said to have
+            translated Chaucer into modern French. <add>[See above, p. 282.]</add></seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

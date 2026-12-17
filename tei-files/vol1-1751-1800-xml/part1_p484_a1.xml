@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/FNS-Spurgeon/4-TEI-Encoding/refs/heads/main/odd/tei_chaucerAllusions.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="part1_p484_a1">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1786, John Pinkerton. Ancient Scotish Poems.</title>
+        <respStmt>
+          <name xml:id="DS">Devani Singh</name>
+          <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="EL">Elina Leblanc</name>
+          <resp>Data modelling, OCR correction, text encoding and uploading in the database.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="JS">Jordan Skinner</name>
+          <resp>Corpus enhacement and verification of data accuracy. Control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="MA">Miranda Althaus</name>
+          <resp>Transcriptions proofreading.</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Project SNSF "Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities" (n°225925)</publisher>
+        <authority>Department of English Language and Literature, Faculty of Humanities, University of Geneva</authority>
+        <address>
+          <addrLine>12, boulevard des Philosophes</addrLine>
+          <addrLine>1205 Genève</addrLine>
+        </address>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/12358699">Pinkerton, John</author>
+            <date cert="high" when="1786">1786</date>
+            <title level="a">Ancient Scotish Poems.</title>
+          </analytic>
+          <monogr>
+            <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>
+            <author>Spurgeon, Caroline</author>
+            <note>We used the digitizations made by Google for the University of Michigan (Public Domain, Google-Digitized). The facsimile can be found on HathiTrust.<ptr target="https://hdl.handle.net/2027/mdp.39015066184931"/></note>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <publisher>University Press</publisher>
+              <date>1925</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+            <biblScope unit="part">I</biblScope>
+            <biblScope unit="page" source="https://hdl.handle.net/2027/mdp.39015016921887?urlappend=%3Bseq=680">484-485</biblScope>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The digital part of the SNSF project 'Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities' aims to create the first open-access database dedicated to the criticism and reception of Chaucer throughout history. It draws on the compilation and cataloguing work carried out by Professor Caroline Spurgeon (1869–1942) and collected in 'Five Hundred Years of Chaucer Criticism and Allusion'. This work consists of three volumes and a supplement, which will be systematically transcribed, corrected, enriched, encoded and published online, in order to facilitate future research and bring new perspectives to light.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The original spelling and punctuation are retained. Meaningful layouts are reproduced, i.e. verses, printed marginalia, dots lines, tables, etc. However, we do not consider, the line breaks for prose, the columns or the curly brackets. The same rules apply for special characters and glyphs. Otiose letters are normalised, as well as spaces before punctuation marks.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="FoNDUE" version="0.1">
+          <label>FoNDUE</label>
+          <ptr target="https://fondue.unige.ch/"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass>
+        <catRef scheme="#criticism" target="#prolixity"/>
+        <catRef scheme="#criticism" target="#dunbar"/>
+        <catRef scheme="#criticism" target="#praised"/>
+        <catRef scheme="#criticism" target="#importationDenied"/>
+        <catRef scheme="#works" target="#millerTale"/>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-08" who="#EL">Creation of the TEI file and enrichment of data</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="allusion">
+        <milestone unit="page" n="484"/>
+        
+        <ab type="imprint">1786. Pinkerton, John. <hi rend="italic">Ancient Scotish Poems</hi>, vol. i, Preface, pp. viii-xi, xvi, xviii. An Essay on the Origin of Scottish Poetry, pp. lxi, lxvi, lxviii, lxx, lxxii. A List of all the Scotish Poets, pp. lxxxii, lxxxix, xc, xciv, cxii. Vol. ii, Notes, pp. 367, 378, 380, 382-4, 397-8, 400, 412, 414, 416, 422-3, 425 n. Appendix, pp. 451, 482. Additions and Corrections, 542.</ab>
+        
+        <ab type="quotation">
+          <seg><note place="margin">[p. xi]</note>These Tales <add>[The Twa Mariit Wemen and the Wedo, and
+            The Freirs of Berwik]</add> place Dunbar in quite a new and more
+            important light; for it is believed they will be as much preferred
+            to his Goldin Terge, and Thistle and Rose, tho these
+            pieces have an elegance and opulence which Chaucer nowhere
+            attains, as Chaucer’s Tales are to his allegorical poems. Dunbar,
+            having a genius at least equal to Chaucer, and perhaps more
+            original; and having the advantage of living a whole century
+            after him, when the language was more rich and expressive;
+            it is no wonder that he should excell that venerable poet in
+            every point, but in the length of his pieces, a most dispensable
+            quality.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. xviii]</note>The old Scotish poets ought to be regarded in the same light
+            as Chaucer and the old English ones; and who suspects that
+            the perusal of the latter can injure the purity of English
+            conversation, or writing? . . . As long as Chaucer is read
+            therefore, and he will be read till the English language perishes,
+            so long may we hope for equal attention to Barbour and
+            Dunbar.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. lxx]</note>And perhaps, if the mixture of French words with English
+            was a fault, Lermont, and not Chaucer, ought to bear the blame;
+            tho there be no doubt but that Lermont and Chaucer only
+            used the language of the politest people of the period.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. lxxii]</note>Mr. Tyrwhitt, in a note to his Life of Chaucer, says,
+            'Chaucer's reputation was as well established in Scotland as in
+            England: and I will take upon me to say, that he was as
+            much the father of poetry in that country, as in this.' This is
+            quite a mistake. Chaucer was in the highest admiration in
+            Scotland, as he justly deserved: but not one Scotish poet
+            has imitated him: or is in the least indebted to him. I wish
+            the Scotish writers had owned him as father of their poetry
+            with all my heart: but not a trace of this can be found.
+            They praise him; but never imitate either his language,
+            
+            <milestone unit="page" n="485"/>
+            
+            stanza, manner, or sentiments. . . . If Mr. Tyrwhitt will
+            point out one imitation of the slightest passage of Chaucer in
+            any Scotish poet whatever, it will operate to his purpose; but
+            I know from certain knowledge that he cannot; so must
+            refuse my assent to his opinion.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. xciv]</note>The Historian of English Poetry <add>[T. Warton, History of
+            English Poetry, vol. ii, 1778, p. 257. See above, p. 454]</add> . . .
+            says  'the Scotish writers have adorned the present period with
+            a degree of sentiment, and spirit, a command of phraseology,
+            and a fertility of imagination not to be found in any English
+            poet since Chaucer and Lydgate.' He might safely have
+            added, 'not even in Chaucer, or Lydgate.'
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[Notes, vol. ii, p. 382]</note>The number of syllables was never attended to by the
+            Gothic or the Saxon poets, save in stanza. . . . This was also
+            the practice of our oldest English poets, and if they who fight
+            for the regularity of Chaucer's couplet-measure had but read
+            the <hi rend="italic">Geste of King Horn</hi> . . . they would have dropt the idea
+            at once.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 398]</note>There is no passage in Chaucer so exquisite as his full
+            description of the Carpenter's Wife in <hi rend="italic">The Miller's Tale</hi>.
+            <lb/>. . . . . . . . . . .</seg>
+           
+          <seg><note place="margin">[p. 400]</note><hi rend="italic">The Millere’s Tale</hi>, a poem which deserves to be called the
+            master piece of Chaucer.</seg>
+            
+          <seg><note place="margin">[p. 482]</note>There are 12 English poems . . . I doubt if any one of
+            these, ascribed to Chaucer, be in the common editions of his
+            works, but he was lord of the manor of poetry for a long time,
+            and all stray cattle went to him.</seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

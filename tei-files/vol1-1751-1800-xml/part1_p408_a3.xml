@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/FNS-Spurgeon/4-TEI-Encoding/refs/heads/main/odd/tei_chaucerAllusions.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="part1_p408_a3">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1754, Zachary Grey. Critical, Historical, and Explanatory Notes on Shakespeare.</title>
+        <respStmt>
+          <name xml:id="DS">Devani Singh</name>
+          <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="EL">Elina Leblanc</name>
+          <resp>Data modelling, OCR correction, text encoding and uploading in the database.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="JS">Jordan Skinner</name>
+          <resp>Corpus enhacement and verification of data accuracy. Control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="MA">Miranda Althaus</name>
+          <resp>Transcriptions proofreading.</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Project SNSF "Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities" (n°225925)</publisher>
+        <authority>Department of English Language and Literature, Faculty of Humanities, University of Geneva</authority>
+        <address>
+          <addrLine>12, boulevard des Philosophes</addrLine>
+          <addrLine>1205 Genève</addrLine>
+        </address>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/44430360">Grey, Zachary</author>
+            <date cert="high" when="1754">1754</date>
+            <title level="a">Critical, Historical, and Explanatory Notes on Shakespeare.</title>
+          </analytic>
+          <monogr>
+            <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>
+            <author>Spurgeon, Caroline</author>
+            <note>We used the digitizations made by Google for the University of Michigan (Public Domain, Google-Digitized). The facsimile can be found on HathiTrust.<ptr target="https://hdl.handle.net/2027/mdp.39015066184931"/></note>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <publisher>University Press</publisher>
+              <date>1925</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+            <biblScope unit="part">I</biblScope>
+            <biblScope unit="page" source="https://hdl.handle.net/2027/mdp.39015016921887?urlappend=%3Bseq=600">408-409</biblScope>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The digital part of the SNSF project 'Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities' aims to create the first open-access database dedicated to the criticism and reception of Chaucer throughout history. It draws on the compilation and cataloguing work carried out by Professor Caroline Spurgeon (1869–1942) and collected in 'Five Hundred Years of Chaucer Criticism and Allusion'. This work consists of three volumes and a supplement, which will be systematically transcribed, corrected, enriched, encoded and published online, in order to facilitate future research and bring new perspectives to light.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The original spelling and punctuation are retained. Meaningful layouts are reproduced, i.e. verses, printed marginalia, dots lines, tables, etc. However, we do not consider, the line breaks for prose, the columns or the curly brackets. The same rules apply for special characters and glyphs. Otiose letters are normalised, as well as spaces before punctuation marks.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="FoNDUE" version="0.1">
+          <label>FoNDUE</label>
+          <ptr target="https://fondue.unige.ch/"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass/>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-08" who="#EL">Creation of the TEI file and enrichment of data</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="allusion">
+        <milestone unit="page" n="408"/>
+        
+        <ab type="imprint">1754. Grey, Zachary. <hi rend="italic">Critical, Historical, and Explanatory Notes on Shakespeare</hi>, vol. i, Preface, p. ix, Notes, pp. 19, 20, 26, 31, 35, 40- 1, 43, 45, 53, 57, 62, 91-2, 125, 128-31, 137-39, 145, 153, 155-6, 158, 163, 173, 191, 196, 231, 234-5, 252, 262, 332, 349, 365-6, 384, 386- 7, 397; vol. ii, pp. 10-12, 16, 22, 34, 37, 39, 41, 81, 104-8, 116, 118, 125, 129, 131, 133, 141-2, 170, 196, 227, 230, 266, 275, 285-6, 308, 316, 321.</ab>
+        
+        <ab type="quotation">
+          <seg><note place="margin">[p. ix]</note>I have read over the works of Chaucer, Skelton, and Spenser,
+            and have endeavoured to point out those passages, which
+            Shakespeare probably borrowed from thence. . .</seg>
+            
+          <seg type="gloss">[It is remarkable what a very large number of notes are
+            here given, compared for instance with Theobald, 1740, on
+            resemblances between Shakespeare and Chaucer, mostly on
+            
+            <milestone unit="page" n="409"/>
+            
+            similar uses of words, but also on similar expressions and
+            references to the same proverbs [i, pp. 20, 366]; or incidents
+            [i, pp. 35, 137]; or things [i, 365]; or persons [ii, 142]; a
+            suggested borrowing by Shakespeare [i, 155]; possible ref. to
+            lines in Chaucer [ii, 125]; comparison of the description of
+            the funeral of Marcius, <hi rend="italic">Coriolanus</hi>, act v, sc. 6, and that of
+            Arcite in Chaucer's <hi rend="italic">Knight's Tale</hi> [ii, 170]; note on duels,
+            <hi rend="italic">Romeo and Juliet</hi>, act iii, sc. 4; [ii, 275] 'one might imagine
+            that duels were prohibited in Chaucer's time from Knt’s Tale'
+            ll. 1704-13.]</seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

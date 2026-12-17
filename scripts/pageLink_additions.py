@@ -2,7 +2,7 @@ from openpyxl import load_workbook
 import xml.etree.ElementTree as eT
 import os
 
-xmlFiles = "../tei-files/vol1-1700-1750-xml"
+xmlFiles = "../tei-files/vol1-1751-1800-xml"
 
 wb = load_workbook(filename='../../3-DataExtraction/pages/hathitrustLinks.xlsx')
 pages = wb['Part1']

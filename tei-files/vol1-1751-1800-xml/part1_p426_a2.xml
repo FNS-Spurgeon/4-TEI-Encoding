@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/FNS-Spurgeon/4-TEI-Encoding/refs/heads/main/odd/tei_chaucerAllusions.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="part1_p426_a2">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1765, Thomas Percy. Reliques of Ancient English Poetry.</title>
+        <respStmt>
+          <name xml:id="DS">Devani Singh</name>
+          <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="EL">Elina Leblanc</name>
+          <resp>Data modelling, OCR correction, text encoding and uploading in the database.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="JS">Jordan Skinner</name>
+          <resp>Corpus enhacement and verification of data accuracy. Control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="MA">Miranda Althaus</name>
+          <resp>Transcriptions proofreading.</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Project SNSF "Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities" (n°225925)</publisher>
+        <authority>Department of English Language and Literature, Faculty of Humanities, University of Geneva</authority>
+        <address>
+          <addrLine>12, boulevard des Philosophes</addrLine>
+          <addrLine>1205 Genève</addrLine>
+        </address>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/68971787">Percy, Thomas</author>
+            <date cert="high" when="1765">1765</date>
+            <title level="a">Reliques of Ancient English Poetry.</title>
+          </analytic>
+          <monogr>
+            <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>
+            <author>Spurgeon, Caroline</author>
+            <note>We used the digitizations made by Google for the University of Michigan (Public Domain, Google-Digitized). The facsimile can be found on HathiTrust.<ptr target="https://hdl.handle.net/2027/mdp.39015066184931"/></note>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <publisher>University Press</publisher>
+              <date>1925</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+            <biblScope unit="part">I</biblScope>
+            <biblScope unit="page" source="https://hdl.handle.net/2027/mdp.39015016921887?urlappend=%3Bseq=618">426-429</biblScope>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The digital part of the SNSF project 'Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities' aims to create the first open-access database dedicated to the criticism and reception of Chaucer throughout history. It draws on the compilation and cataloguing work carried out by Professor Caroline Spurgeon (1869–1942) and collected in 'Five Hundred Years of Chaucer Criticism and Allusion'. This work consists of three volumes and a supplement, which will be systematically transcribed, corrected, enriched, encoded and published online, in order to facilitate future research and bring new perspectives to light.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The original spelling and punctuation are retained. Meaningful layouts are reproduced, i.e. verses, printed marginalia, dots lines, tables, etc. However, we do not consider, the line breaks for prose, the columns or the curly brackets. The same rules apply for special characters and glyphs. Otiose letters are normalised, as well as spaces before punctuation marks.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="FoNDUE" version="0.1">
+          <label>FoNDUE</label>
+          <ptr target="https://fondue.unige.ch/"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass>
+        <catRef scheme="#criticism" target="#humourWit"/>
+        <catRef scheme="#criticism" target="#corruptedEnglish"/>
+        <catRef scheme="#works" target="#mercilessBeauty"/>
+        <catRef scheme="#works" target="#sirThopas"/>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-08" who="#EL">Creation of the TEI file and enrichment of data</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="allusion">
+        <milestone unit="page" n="426"/>
+        
+        <ab type="imprint">1765. Percy, Thomas, Bp. of Dromore. <hi rend="italic">Reliques of Ancient English Poetry</hi>, vol. i, pp. ix, 32, 123-4; vol. ii, pp. 6-7, 11, 13, 43, 164; vol. iii, pp. viii, ix, xii, xviii, xxi, xxiii, 11, 104, 209.</ab>
+        
+        <ab type="quotation">
+          <seg><add>[Added in vol. i, p. Iv, of 2nd edn., 1767]</add> Junius interprets
+            glees by <hi rend="italic">Musica Instrumenta</hi>, in the following passages
+            of Chaucer's Third Boke of Fame—
+            <lg>
+              <l>. . . Stoden . . the castell all aboutin</l>
+              <l>Of all maner of Mynstrales . . .</l>
+              <l>And other harpers many one,</l>
+              <l>And the Briton Glaskyrion.</l>
+            </lg>
+            <add>[House of Fame, Skeat, Bk. iii, ll. 1195-7, 1205, 6.]</add>
+            See below, vol. iii.</seg>
+            
+          <seg><note place="margin">[vol i, p. 32]</note>The Jew's daughter, a scottish ballad . . . The following
+            ballad is probably built upon some Italian Legend, and bears
+            a great resemblance to the Prioresse’s Tale in Chaucer. . . .
+            The conclusion of this ballad appears to be wanting; what it
+            probably contained may be seen in Chaucer.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[pp. 123, 124]</note>In Chaucer's Time "Plays of Miracles" <add>[the words "in
+            Lent" added in edn. 3, 1775]</add> were the common resort of
+            
+            <milestone unit="page" n="427"/>
+            
+            idle gossips. <add>[Note]</add> See Prologue to Wife of Bath’s Tale,
+            v. 558, Urry’s ed. <add>[l. 558, Skeat’s edn.]</add>
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[vol. ii, pp. 6, 7]</note>This antique Elegy <add>[on the Death of King Edward I]</add> is
+            extracted from the same MS. volume as the preceding article
+            <add>[Richard of Almaigne]</add>; is found with the same peculiarities
+            of writing and orthography; and tho' written at near the
+            distance of half a century contains little or no variation of
+            idiom: whereas the next following poem by Chaucer, <add>[see
+            below,]</add> which was probably written not more than 50 or 60
+            years after this, exhibits almost a new language. This seems
+            to countenance the opinion of some antiquaries that this great
+            poet made considerable innovations in his mother tongue,
+            and introduced many terms, and new modes of speech from
+            other languages.
+            <lb/>. . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 11]</note>An original Ballad by Chaucer.
+            <lb/>This little sonnet, which hath escaped all the editors of
+            Chaucer's works, is now printed for the first time from an
+            ancient MS. in the Pepysian library, that contains many other
+            poems of its venerable author. The versification is of that
+            species, which the French call RONDEAU, very naturally
+            englished by our honest countrymen ROUND O. Tho' so
+            early adopted by them, our ancestors had not the honour of
+            inventing it: Chaucer picked it up, along with other better
+            things, among the neighbouring nations. A fondness for
+            laborious trifles hath always prevailed in the dawn of literature.
+            The ancient Greek poets had their WINGS and AXES: the
+            great father of English poesy may therefore be pardoned one
+            poor solitary RONDEAU.—Dan Geofrey Chaucer died Oct. 25,
+            1400, aged 72.
+            <lb/>. . . . . . . . . .
+          </seg>
+            
+          <seg>
+            <lg>
+              <l>youre two eyn will sle me sodenly</l>
+              <l>I may the beaute of them not sustene.</l>
+            </lg>
+            . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 13]</note>It does honour to the good sense of this nation, that while
+            all Europe was captivated with the bewitching charms of
+            Chivalry and Romance, two of our writers in the crudest
+            times could see thro' the false glare that surrounded them, and
+            discover whatever was absurd in them both. Chaucer wrote
+            his Rhyme of sir Tropas <add>[sic]</add> in ridicule of the latter, and in
+            
+            <milestone unit="page" n="428"/>
+            
+            the following poem <add>[The Turnament of Tottenham]</add> we have
+            a humourous burlesque of the former.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 48]</note>This little piece <add>[A Ballet by the Earl Rivers]</add>, . . . is
+            written in imitation of a poem of Chaucer's, that will be
+            found in Urry's Edit., 1721, pag. 555, beginning thus,
+            Alone walkyng, In thought plainyng, &amp;c.
+            <lb/>. . . . . . . . . . .</seg>
+           
+          <seg type="gloss"><note place="margin">[p. 161-4]</note> [ref. to the word 'fitt' as used by Chaucer in Sir Thopas.]
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg type="gloss"><note place="margin">[vol iii, p. viii]</note>[ref. to Chaucer's Sir Thopas; the verse naming the
+            romances is quoted.]</seg>
+            
+          <seg>They <add>[the romances of chivalry]</add> cannot indeod be put in
+            competition with the nervous productions of so universal and
+            commanding a genius as Chaucer, but they have a simplicity
+            that makes them be read with lese interruption, and be more
+            easily understood. . . .</seg>
+            
+          <seg><note place="margin">[p. ix]</note>. . . Chaucer and Spenser . . . abound with perpetual
+            allusions to them <add>[romances of chivalry]</add>. . . .</seg>
+            
+          <seg><note place="margin">[p. xii]</note>I shall select the Romance of Libius Disconius, as being
+            one of those mentioned by Chaucer. . . .</seg>
+            
+          <seg><note place="margin">[p. xvii]</note>I shall conclude this prolix account, with a List of such
+            old Metrical Romances as are still extant: beginning with those mentioned by Chaucer. . . .</seg>
+            
+          <seg><note place="margin">[p. xviii]</note>As for Blandamoure, no Romance with this title has been
+            discovered; but as the word occurs in that of Libeaux, 'tis
+            possible Chaucer's memory deceived him. . . .</seg>
+            
+          <seg><note place="margin">[p. xxi]</note>Sir Isenbras . . . is quoted in Chaucer's R. of Thop, v. 6.
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. xxiii]</note>The Squyr of Lowe degre, is one of those burlesqued by
+            Chaucer. . . .</seg>
+            
+          <seg><note place="margin">[p. 11]</note>THE MARRIAGE OF SIR GAWAINE is chiefly taken from the
+            fragment of an old ballad in the Editor's MS. which he has
+            reason to believe more ancient than the time of Chaucer, and
+            what furnished that bard with his Wife of Bath's Tale.
+            <lb/>. . . . . . . . . .</seg>
+            
+          <seg><add>[Added in edn. 3, 1775, p. 43.]</add> See what is said
+            concerning the hero of this song <add>[Glasgerion]</add>, (who is
+            celebrated by Chaucer under the name of Glaskyrion) in the
+            Essay prefixed to Vol. I. Note H <add>[or rather I]</add> Pt IV. (2).
+            <add>[See above, vol. i.]</add></seg>
+          
+          <milestone unit="page" n="429"/>
+            
+          <seg type="gloss"><note place="margin">[p. 104]</note>[Sir Guy quoted by Chaucer.]
+            <lb/>. . . . . . . . . . .</seg>
+            
+          <seg><note place="margin">[p. 209]</note>THE FAIRIES FAREWELL. The departure of the Fairies is here
+            attributed to the abolition of monkery: Chaucer has, with equal
+            humour, assigned a cause the very reverse. <add>[Wife of Bath’s
+            Tale, ll. 1-16.]</add></seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

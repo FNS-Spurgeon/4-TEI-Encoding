@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/FNS-Spurgeon/4-TEI-Encoding/refs/heads/main/odd/tei_chaucerAllusions.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="part1_p452_a1">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1778, Unknown. Encyclopœdia Britannica.</title>
+        <respStmt>
+          <name xml:id="DS">Devani Singh</name>
+          <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="EL">Elina Leblanc</name>
+          <resp>Data modelling, OCR correction, text encoding and uploading in the database.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="JS">Jordan Skinner</name>
+          <resp>Corpus enhacement and verification of data accuracy. Control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="MA">Miranda Althaus</name>
+          <resp>Transcriptions proofreading.</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Project SNSF "Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities" (n°225925)</publisher>
+        <authority>Department of English Language and Literature, Faculty of Humanities, University of Geneva</authority>
+        <address>
+          <addrLine>12, boulevard des Philosophes</addrLine>
+          <addrLine>1205 Genève</addrLine>
+        </address>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author>Unknown</author>
+            <date cert="high" when="1778">1778</date>
+            <title level="a">Encyclopœdia Britannica.</title>
+          </analytic>
+          <monogr>
+            <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>
+            <author>Spurgeon, Caroline</author>
+            <note>We used the digitizations made by Google for the University of Michigan (Public Domain, Google-Digitized). The facsimile can be found on HathiTrust.<ptr target="https://hdl.handle.net/2027/mdp.39015066184931"/></note>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <publisher>University Press</publisher>
+              <date>1925</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+            <biblScope unit="part">I</biblScope>
+            <biblScope unit="page" source="https://hdl.handle.net/2027/mdp.39015016921887?urlappend=%3Bseq=648">452-454</biblScope>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The digital part of the SNSF project 'Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities' aims to create the first open-access database dedicated to the criticism and reception of Chaucer throughout history. It draws on the compilation and cataloguing work carried out by Professor Caroline Spurgeon (1869–1942) and collected in 'Five Hundred Years of Chaucer Criticism and Allusion'. This work consists of three volumes and a supplement, which will be systematically transcribed, corrected, enriched, encoded and published online, in order to facilitate future research and bring new perspectives to light.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The original spelling and punctuation are retained. Meaningful layouts are reproduced, i.e. verses, printed marginalia, dots lines, tables, etc. However, we do not consider, the line breaks for prose, the columns or the curly brackets. The same rules apply for special characters and glyphs. Otiose letters are normalised, as well as spaces before punctuation marks.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="FoNDUE" version="0.1">
+          <label>FoNDUE</label>
+          <ptr target="https://fondue.unige.ch/"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass>
+        <catRef scheme="#biography" target="#other-episodes"/>
+        <catRef scheme="#biography" target="#english"/>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-08" who="#EL">Creation of the TEI file and enrichment of data</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="allusion">
+        <milestone unit="page" n="452"/>
+        
+        <ab type="imprint">1778. Unknown. <hi rend="italic">Encyclopœdia Britannica</hi>, 2nd edition, 10 vols, 1778-83, article Chaucer, vol. iii, 1778, pp. 1799-1800. [For Lydgate article, see below, 1780.]</ab>
+        
+        <ab type="quotation">
+          <seg type="gloss">[The history of the Chaucer articles in the Encyclopœdia
+            Britannica is briefly as follows:
+            <list>
+              <item>1st edn., 3 vols., 1771. No Chaucer article.</item>
+              <item>2nd edn., 10 vols., 1778-83. Chaucer and Lydgate articles
+              first appear, (extracts from them are given below) 1778 and 1780.</item>
+              <item>3rd edn., 18 vols., 1797. | 4th ,, 20 vols., 1810. | 5th ,, 20 vols., 1817. These same Chaucer and Lydgate
+              articles are reprinted. They are also reprinted in other Cyclopædias, such as the English Cycl. 1802.</item>
+              <item>6th ,, has not been seen.</item>
+              <item>7th ,, 21 vols., 1842. A New Chaucer article signed 'C.C.C.' (Charles Cowden Clarke ?)
+              see below, 1842. The Lydgate article of 1778 is reprinted.</item>
+              <item>8th edn., 21 vols., 1853-60. Exactly the same Chaucer
+              article as in the 7th edn., 1842 (giving the story of Chaucer's
+              flight and imprisonment, proved impossible by Nicolas in 1845,
+              and with no reference to Nicolas's  'Life' published in 1845),
+              but now signed  'D.L.' (David Laing?). A new Lydgate article,
+              unsigned, see below, 1857.</item>
+              <item>9th edn., 24 vols., 1875-89. New Chaucer and Lydgate
+              articles by W. Minto, see below, 1876, and 1883.</item>
+              <item>10th edn., 11 new vols., 1902-3. No Chaucer article or supplement to it.</item>
+              <item>11th edn., 29 vols., 1910-11. A sound and accurate Chaucer
+              article by Mr. A. W. Pollard embodying all Chaucer information
+              and discoveries up to the time of writing.</item>
+            </list>
+            The article of 1778 is as follows:]</seg>
+            
+          <seg><note place="margin">[p. 1799, col. 2]</note>Chaucer (Sir Geofrey) an eminent English poet in the 14th
+            century, born at London in 1328.</seg>
+            
+          <seg type="gloss">[There follows the usual
+            account of the poet's travels, studies at the Inner Temple,
+            
+            <milestone unit="page" n="453"/>
+            
+            his posts at Court and his missions abroad.]</seg>
+            
+          <seg>At this period <add>[after he had returned from Genoa and had been made
+            comptroller of the customs]</add> Chaucer's income was about
+            £1000 a year; a sum which in those days might well enable
+            him to live, as he says he did, with dignity in office, and
+            hospitality among his friends. It was in this meridian blaze
+            of prosperity, in perfect health of body and peace of mind,
+            that he wrote his most humorous poems.</seg>
+            
+          <seg type="gloss">[His connection with the duke of Lancaster; Chaucer's misfortunes caused
+            him to write <hi rend="italic">The Testament of Love</hi>].</seg>
+            
+          <seg><note place="margin">[p. 1800, col. 1]</note>The duke of Lancaster at last surmounting his troubles,
+            married lady Catharine Swynford, sister to Chaucer's wife;
+            so that Thomas Chaucer, our poet's son, became allied to
+            most of the nobility, and to several of the Kings of England.
+            Now the sun began to shine upon Chaucer with an evening
+            ray; for by the influence of the duke's marriage, he again
+            grew to a considerable share of wealth. . . . <add>[Henry IV
+            assumed the crown.]</add> The measures and grants of the late
+            king were annulled; and Chaucer, in order to procure fresh
+            grants of his pensions, left his retirement, and applied to
+            court: where, though he gained a confirmation of some
+            grants, yet the fatigue of attendance, and his great age,
+            prevented him from enjoying them. He fell sick at London;
+            and ended his days in the 72nd year of his age, leaving the
+            world as though he despised it, as appears from his song of
+            <hi rend="italic">Flie from the Prese</hi>. The year before his death he had the
+            happiness, if at his time of life it might be so called, to see the
+            son of his brother-in-law (Hen. IV) seated on the throne.</seg>
+            
+          <seg type="gloss">[Tomb in Westminster Abbey, editions of his works.]</seg>
+            
+          <seg>Chaucer was not only the first, but one of the best poets
+            which these kingdoms ever produced. He was equally
+            great in every species of poetry which he attempted; and
+            his poems in general possess every kind of excellence, even
+            to a modern reader, except melody and accuracy of measure;
+            defects which are to be attributed to the imperfect state of
+            our language, and the infancy of the art in this kingdom at
+            the time when he wrote.</seg>
+            
+          <seg type="gloss">[Dryden quoted as stating that he
+            venerated Chaucer as the Greeks did Homer, and that he is
+            a perpetual fountain of good sense, &amp;c.]</seg>
+            
+          <seg>This character Chaucer certainly deserved. He had read a great deal; and
+            was a man of the world, and of sound judgement. He was the
+            first English poet who wrote poetically, as Dr. Johnson
+            
+            <milestone unit="page" n="454"/>
+            
+            observes in the preface to his dictionary, and (he might have
+            added) who wrote like a gentleman. He had also the merit
+            of improving our language considerably, by the introduction
+            and naturalisation of words from the Provençal, at that time
+            the most polished dialect in Europe.</seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>

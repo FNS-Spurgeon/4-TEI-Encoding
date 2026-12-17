@@ -2,59 +2,11 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="1e408f03-e2ce-49f0-a340-5c758aec5f9f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/scripts/authorsList.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/authorsList.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/csv2tei.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/csv2tei.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/pageLink_additions.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/pageLink_additions.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tei-files/authors.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/authors.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a5.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a6.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p160_a6.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p161_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p161_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p161_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p161_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p161_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p161_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p161_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p161_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p162_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p162_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p162_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p162_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p162_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p162_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p163_a5.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a5.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a6.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a6.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a7.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a7.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a8.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p164_a8.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p165_a5.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a5.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a6.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p166_a6.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p167_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p167_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p167_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p167_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p168_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p168_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p169_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p169_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p169_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p169_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p169_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p169_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p169_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p169_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p170_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p170_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p170_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p170_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p170_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p170_a3.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p170_a4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p170_a4.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p171_a1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p171_a1.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p171_a2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p171_a2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tei-files/supplement/supp_p171_a3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/tei-files/supplement/supp_p171_a3.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,8 +54,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.30387.173" />
-        <option value="bundled-python-sdk-4762d8aabb82-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.30387.173" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.33813.122" />
+        <option value="bundled-python-sdk-a7c6da21df56-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.33813.122" />
       </set>
     </attachedChunks>
   </component>
@@ -147,6 +99,9 @@
       <workItem from="1792503888859" duration="3858000" />
       <workItem from="1793283219970" duration="573000" />
       <workItem from="1795511371969" duration="167000" />
+      <workItem from="1796718759444" duration="1278000" />
+      <workItem from="1797437779073" duration="276000" />
+      <workItem from="1797502283586" duration="176000" />
     </task>
     <servers />
   </component>
@@ -156,10 +111,10 @@
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/4_TEI_Encoding$authorViaf.coverage" NAME="authorViaf Coverage Results" MODIFIED="1790061421732" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
     <SUITE FILE_PATH="coverage/4_TEI_Encoding$tei2json.coverage" NAME="tei2json Coverage Results" MODIFIED="1792507889977" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
-    <SUITE FILE_PATH="coverage/4_TEI_Encoding$csv2tei.coverage" NAME="csv2tei Coverage Results" MODIFIED="1793283722539" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
+    <SUITE FILE_PATH="coverage/4_TEI_Encoding$csv2tei.coverage" NAME="csv2tei Coverage Results" MODIFIED="1796719940767" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
     <SUITE FILE_PATH="coverage/4_TEI_Encoding$TEI_Additions.coverage" NAME="TEI_Additions Coverage Results" MODIFIED="1784107650790" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
     <SUITE FILE_PATH="coverage/4_TEI_Encoding$tei2datatable.coverage" NAME="tei2datatable Coverage Results" MODIFIED="1790763520680" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
-    <SUITE FILE_PATH="coverage/4_TEI_Encoding$pageLink_additions.coverage" NAME="pageLink_additions Coverage Results" MODIFIED="1789458678261" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
-    <SUITE FILE_PATH="coverage/4_TEI_Encoding$authorsList.coverage" NAME="authorsList Coverage Results" MODIFIED="1795511459650" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
+    <SUITE FILE_PATH="coverage/4_TEI_Encoding$pageLink_additions.coverage" NAME="pageLink_additions Coverage Results" MODIFIED="1797437816280" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
+    <SUITE FILE_PATH="coverage/4_TEI_Encoding$authorsList.coverage" NAME="authorsList Coverage Results" MODIFIED="1797502341351" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
   </component>
 </project>

@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/FNS-Spurgeon/4-TEI-Encoding/refs/heads/main/odd/tei_chaucerAllusions.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="part1_p417_a4">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1760, Thomas Gray. [Letter] to [Horace] Walpole on 'Anecdotes of Painting.'</title>
+        <respStmt>
+          <name xml:id="DS">Devani Singh</name>
+          <resp>Principal investigator of the project. Supervision of the workflow and control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="EL">Elina Leblanc</name>
+          <resp>Data modelling, OCR correction, text encoding and uploading in the database.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="JS">Jordan Skinner</name>
+          <resp>Corpus enhacement and verification of data accuracy. Control of data quality.</resp>
+        </respStmt>
+        <respStmt>
+          <name xml:id="MA">Miranda Althaus</name>
+          <resp>Transcriptions proofreading.</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Project SNSF "Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities" (n°225925)</publisher>
+        <authority>Department of English Language and Literature, Faculty of Humanities, University of Geneva</authority>
+        <address>
+          <addrLine>12, boulevard des Philosophes</addrLine>
+          <addrLine>1205 Genève</addrLine>
+        </address>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <author cert="high" role="M" ref="http://viaf.org/viaf/9889965">Gray, Thomas</author>
+            <date cert="high" when="1760">1760</date>
+            <title level="a">[Letter] to [Horace] Walpole on 'Anecdotes of Painting.'</title>
+          </analytic>
+          <monogr>
+            <title level="m">Five Hundred Years of Chaucer Criticism and Allusion</title>
+            <author>Spurgeon, Caroline</author>
+            <note>We used the digitizations made by Google for the University of Michigan (Public Domain, Google-Digitized). The facsimile can be found on HathiTrust.<ptr target="https://hdl.handle.net/2027/mdp.39015066184931"/></note>
+            <imprint>
+              <pubPlace>Cambridge</pubPlace>
+              <publisher>University Press</publisher>
+              <date>1925</date>
+            </imprint>
+            <biblScope unit="volume">1</biblScope>
+            <biblScope unit="part">I</biblScope>
+            <biblScope unit="page" source="https://hdl.handle.net/2027/mdp.39015016921887?urlappend=%3Bseq=609">417-418</biblScope>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>The digital part of the SNSF project 'Caroline Spurgeon: Chaucer Allusions, Shakespeare's Imagery, and the Digital Humanities' aims to create the first open-access database dedicated to the criticism and reception of Chaucer throughout history. It draws on the compilation and cataloguing work carried out by Professor Caroline Spurgeon (1869–1942) and collected in 'Five Hundred Years of Chaucer Criticism and Allusion'. This work consists of three volumes and a supplement, which will be systematically transcribed, corrected, enriched, encoded and published online, in order to facilitate future research and bring new perspectives to light.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>The original spelling and punctuation are retained. Meaningful layouts are reproduced, i.e. verses, printed marginalia, dots lines, tables, etc. However, we do not consider, the line breaks for prose, the columns or the curly brackets. The same rules apply for special characters and glyphs. Otiose letters are normalised, as well as spaces before punctuation marks.</p>
+      </editorialDecl>
+      <appInfo>
+        <application ident="FoNDUE" version="0.1">
+          <label>FoNDUE</label>
+          <ptr target="https://fondue.unige.ch/"/>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+      </langUsage>
+      <textClass>
+        <catRef scheme="#biography" target="#genealogy"/>
+        <catRef scheme="#biography" target="#other-holders"/>
+        <catRef scheme="#biography" target="#original"/>
+        <catRef scheme="#biography" target="#engraved"/>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-12-08" who="#EL">Creation of the TEI file and enrichment of data</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="allusion">
+        <milestone unit="page" n="417"/>
+        
+        <ab type="imprint">1760. Gray, Thomas. [<hi rend="italic">Letter</hi>] <hi rend="italic">to</hi> [<hi rend="italic">Horace</hi>] <hi rend="italic">Walpole on 'Anecdotes of Painting,'</hi> [dated] Cambridge, Sept. 2, 1760. (Gray’s Letters, ed. D. C. Tovey, 1900-12, vol. iii, pp. 325-6, 330.)</ab>
+        
+        <ab type="quotation">
+          <seg><note place="margin">[p. 325]</note>Mr. Vertue’s MSS. (as I do not doubt you have experienced)
+            will often put you on a false scent. Be assured that Occleve's
+            portrait of Chaucer is not, nor ever was, in St. John’s Library:
+            they have a MS. of the Troilus and Cressida without illuminations,
+            and no other part of his works. In the University
+            Library, indeed, there is a large volume with most of his
+            works on vellum, and by way of frontispiece is (pasted in) a
+            pretty old print, taken (as it says) by Mr. Speed from Occleve's
+            original painting in the book <hi rend="italic">De Regimine Principum</hi>, in the
+            middle is Chaucer, a whole length, the same countenance,
+            
+            <milestone unit="page" n="418"/>
+            
+            attitude, and dress that Vertue gives you in the two heads
+            which he has engraved of him; the border is composed of
+            escutcheons of arms, all the alliances of the Chaucer family,
+            and at bottom the tomb of Thomas Chaucer and Maud
+            Burghershe at Ewelm. The print and all the arms are neatly
+            coloured. I only describe this because I never took notice of
+            such a print any where else, though perhaps you may know it;
+            for I suppose it was done for some of Speed’s works. About
+            the painting I have a great puzzle in my head between
+            Vertue, Mʳ. D’Urry, and Bishop Tanner. Vertue (you know)
+            has twice engraved Chaucer’s head, once for D’Urry’s edition
+            of his works, and a second time in the set of poets' heads.
+            Both are done from Occleve’s painting; but he never tells
+            us where he found the painting, as he generally uses to do.
+            D’Urry says there is a portrait of Chaucer (doubtless a whole
+            length), for he describes his port and stature from it, in
+            possession of George Greenwood, Esq., of Chastleton in
+            Gloucestershire. A little after he too mentions the picture by
+            Occleve, but whether the same or not does not appear.
+            Tanner, in his <hi rend="italic">Bibliotheca</hi> (Artic. Chaucer, see the notes)
+            <add>[see above, 1748, p. 395]</add>, speaks of Occleve’s painting too,
+            but names another work of his (not the <hi rend="italic">De Regim. Principum</hi>),
+            and adds, that it is in <hi rend="italic">the King’s Library at Westminster</hi>: if
+            so, you will certainly find it in the Museum, and Casley's
+            Catalogue will direct you to the place.</seg>
+        </ab>
+      </div>
+    </body>
+  </text>
+</TEI>
